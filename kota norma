@@ -1,0 +1,2754 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kota Norma 3D: Misi Warga Berkemajuan - Kelas 5 SD</title>
+    <!-- Tailwind CSS (sudah dikompilasi & disisipkan, tanpa CDN) -->
+    <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.bottom-24{bottom:6rem}.bottom-3{bottom:.75rem}.bottom-6{bottom:1.5rem}.left-1\/2{left:50%}.left-3{left:.75rem}.left-5{left:1.25rem}.right-3{right:.75rem}.right-4{right:1rem}.top-3{top:.75rem}.top-\[120px\]{top:120px}.top-\[64px\]{top:64px}.top-\[72px\]{top:72px}.z-20{z-index:20}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-14{height:3.5rem}.h-16{height:4rem}.h-20{height:5rem}.h-32{height:8rem}.h-7{height:1.75rem}.h-9{height:2.25rem}.h-auto{height:auto}.max-h-\[calc\(100vh-200px\)\]{max-height:calc(100vh - 200px)}.w-14{width:3.5rem}.w-16{width:4rem}.w-20{width:5rem}.w-32{width:8rem}.w-7{width:1.75rem}.w-9{width:2.25rem}.w-\[190px\]{width:190px}.w-\[300px\]{width:300px}.w-\[92vw\]{width:92vw}.w-\[94vw\]{width:94vw}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-\[300px\]{max-width:300px}.max-w-\[46vw\]{max-width:46vw}.max-w-\[88vw\]{max-width:88vw}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.resize{resize:both}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.space-y-0\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.125rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.125rem*var(--tw-space-y-reverse))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[20px\]{border-radius:20px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-amber-400\/30{border-color:rgba(251,191,36,.3)}.border-amber-400\/50{border-color:rgba(251,191,36,.5)}.border-amber-400\/70{border-color:rgba(251,191,36,.7)}.border-blue-400\/30{border-color:rgba(96,165,250,.3)}.border-emerald-400{--tw-border-opacity:1;border-color:rgb(52 211 153/var(--tw-border-opacity,1))}.border-emerald-400\/30{border-color:rgba(52,211,153,.3)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-emerald-500\/50{border-color:rgba(16,185,129,.5)}.border-indigo-400{--tw-border-opacity:1;border-color:rgb(129 140 248/var(--tw-border-opacity,1))}.border-indigo-400\/30{border-color:rgba(129,140,248,.3)}.border-indigo-500\/40{border-color:rgba(99,102,241,.4)}.border-pink-400\/40{border-color:rgba(244,114,182,.4)}.border-rose-400\/30{border-color:rgba(251,113,133,.3)}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-rose-500\/50{border-color:rgba(244,63,94,.5)}.border-rose-700{--tw-border-opacity:1;border-color:rgb(190 18 60/var(--tw-border-opacity,1))}.border-sky-400\/40{border-color:rgba(56,189,248,.4)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-slate-700\/80{border-color:rgba(51,65,85,.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-white\/25{border-color:hsla(0,0%,100%,.25)}.border-white\/60{border-color:hsla(0,0%,100%,.6)}.border-white\/70{border-color:hsla(0,0%,100%,.7)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-400\/90{background-color:rgba(251,191,36,.9)}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-black\/15{background-color:rgba(0,0,0,.15)}.bg-black\/25{background-color:rgba(0,0,0,.25)}.bg-blue-500\/20{background-color:rgba(59,130,246,.2)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-emerald-950\/50{background-color:rgba(2,44,34,.5)}.bg-emerald-950\/60{background-color:rgba(2,44,34,.6)}.bg-emerald-950\/70{background-color:rgba(2,44,34,.7)}.bg-indigo-500\/25{background-color:rgba(99,102,241,.25)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-indigo-950\/80{background-color:rgba(30,27,75,.8)}.bg-indigo-950\/95{background-color:rgba(30,27,75,.95)}.bg-pink-500\/20{background-color:rgba(236,72,153,.2)}.bg-rose-500\/20{background-color:rgba(244,63,94,.2)}.bg-rose-600\/90{background-color:rgba(225,29,72,.9)}.bg-rose-950\/60{background-color:rgba(76,5,25,.6)}.bg-rose-950\/70{background-color:rgba(76,5,25,.7)}.bg-rose-950\/80{background-color:rgba(76,5,25,.8)}.bg-rose-950\/95{background-color:rgba(76,5,25,.95)}.bg-sky-500\/20{background-color:rgba(14,165,233,.2)}.bg-sky-500\/85{background-color:rgba(14,165,233,.85)}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.bg-slate-700\/85{background-color:rgba(51,65,85,.85)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-800\/40{background-color:rgba(30,41,59,.4)}.bg-slate-800\/70{background-color:rgba(30,41,59,.7)}.bg-slate-800\/80{background-color:rgba(30,41,59,.8)}.bg-slate-800\/90{background-color:rgba(30,41,59,.9)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/50{background-color:rgba(15,23,42,.5)}.bg-slate-900\/95{background-color:rgba(15,23,42,.95)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23/var(--tw-bg-opacity,1))}.bg-slate-950\/60{background-color:rgba(2,6,23,.6)}.bg-slate-950\/80{background-color:rgba(2,6,23,.8)}.bg-slate-950\/90{background-color:rgba(2,6,23,.9)}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.bg-white\/20{background-color:hsla(0,0%,100%,.2)}.bg-white\/70{background-color:hsla(0,0%,100%,.7)}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgba(245,158,11,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-amber-600{--tw-gradient-from:#d97706 var(--tw-gradient-from-position);--tw-gradient-to:rgba(217,119,6,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgba(37,99,235,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgba(52,211,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-emerald-600{--tw-gradient-from:#059669 var(--tw-gradient-from-position);--tw-gradient-to:rgba(5,150,105,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-indigo-600{--tw-gradient-from:#4f46e5 var(--tw-gradient-from-position);--tw-gradient-to:rgba(79,70,229,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-rose-600{--tw-gradient-from:#e11d48 var(--tw-gradient-from-position);--tw-gradient-to:rgba(225,29,72,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-blue-600{--tw-gradient-to:rgba(37,99,235,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#2563eb var(--tw-gradient-via-position),var(--tw-gradient-to)}.via-orange-500{--tw-gradient-to:rgba(249,115,22,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#f97316 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-emerald-600{--tw-gradient-to:#059669 var(--tw-gradient-to-position)}.to-indigo-700{--tw-gradient-to:#4338ca var(--tw-gradient-to-position)}.to-orange-500{--tw-gradient-to:#f97316 var(--tw-gradient-to-position)}.to-orange-700{--tw-gradient-to:#c2410c var(--tw-gradient-to-position)}.to-red-700{--tw-gradient-to:#b91c1c var(--tw-gradient-to-position)}.to-rose-500{--tw-gradient-to:#f43f5e var(--tw-gradient-to-position)}.to-teal-400{--tw-gradient-to:#2dd4bf var(--tw-gradient-to-position)}.to-teal-700{--tw-gradient-to:#0f766e var(--tw-gradient-to-position)}.p-1\.5{padding:.375rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.pb-2{padding-bottom:.5rem}.pb-3{padding-bottom:.75rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10\.5px\]{font-size:10.5px}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-blue-100{--tw-text-opacity:1;color:rgb(219 234 254/var(--tw-text-opacity,1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253/var(--tw-text-opacity,1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-indigo-100\/90{color:rgba(224,231,255,.9)}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252/var(--tw-text-opacity,1))}.text-pink-300{--tw-text-opacity:1;color:rgb(249 168 212/var(--tw-text-opacity,1))}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230/var(--tw-text-opacity,1))}.text-rose-100\/90{color:rgba(255,228,230,.9)}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/90{color:hsla(0,0%,100%,.9)}.placeholder-slate-400::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.opacity-60{opacity:.6}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-2xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.drop-shadow{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.drop-shadow{--tw-drop-shadow:drop-shadow(0 1px 2px rgba(0,0,0,.1)) drop-shadow(0 1px 1px rgba(0,0,0,.06))}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.hover\:border-amber-400\/70:hover{border-color:rgba(251,191,36,.7)}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241/var(--tw-bg-opacity,1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.hover\:bg-slate-600:hover{--tw-bg-opacity:1;background-color:rgb(71 85 105/var(--tw-bg-opacity,1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.focus\:border-amber-400:focus{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width:640px){.sm\:block{display:block}.sm\:h-10{height:2.5rem}.sm\:h-20{height:5rem}.sm\:w-10{width:2.5rem}.sm\:w-20{width:5rem}.sm\:w-\[420px\]{width:420px}.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:gap-2{gap:.5rem}.sm\:gap-4{gap:1rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:bottom-8{bottom:2rem}.md\:top-3{top:.75rem}.md\:top-\[76px\]{top:76px}.md\:w-auto{width:auto}.md\:max-w-\[44vw\]{max-width:44vw}}@media (min-width:1024px){.lg\:inline{display:inline}}</style>
+    <!-- Tone.js untuk efek suara edukatif (tanpa musik latar, sesuai aturan OMBN 2027) -->
+    <!-- (Tone.js dimuat otomatis setelah klik/sentuh pertama agar browser tidak memblokir audio) -->
+    <!-- Three.js untuk dunia kota 3D -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Google Fonts: Fredoka & Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        html, body { height: 100%; }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        h1, h2, h3, .font-game { font-family: 'Fredoka', sans-serif; }
+        .game-btn {
+            transition: all 0.16s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+        }
+        .game-btn:hover:not(:disabled) { transform: translateY(-2px); filter: brightness(1.06); }
+        .game-btn:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35); }
+        #gameCanvas {
+            position: fixed; inset: 0;
+            display: block; width: 100vw; height: 100vh;
+            touch-action: none; cursor: grab;
+        }
+        #gameCanvas:active { cursor: grabbing; }
+        .char-card { transition: all 0.2s ease; }
+        .char-card.selected {
+            border-color: #f59e0b;
+            background: rgba(245, 158, 11, 0.18);
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+            transform: translateY(-3px);
+        }
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.5); }
+            50% { box-shadow: 0 0 0 8px rgba(250, 204, 21, 0); }
+        }
+        .active-stage-badge { animation: pulseGlow 1.8s infinite; }
+        .hud-panel {
+            background: rgba(15, 23, 42, 0.82);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 1px solid rgba(148, 163, 184, 0.25);
+        }
+        .light-dot { width: 11px; height: 11px; border-radius: 9999px; display: inline-block; }
+        #minimap { width: 190px; height: 190px; display: block; }
+        /* Kontrol layar sentuh */
+        .touch-only { display: none; }
+        body.touch .touch-only { display: flex; }
+        body.touch .desktop-only { display: none !important; }
+        body.touch #mapCluster { top: 76px; bottom: auto; left: 12px; }
+        body.touch #minimap { width: 130px; height: 130px; }
+        body.touch #trafficWidget { width: 130px; font-size: 9.5px; }
+        #joyBase { touch-action: none; }
+        .touch-btn { touch-action: none; }
+        @keyframes bob { 0%,100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -4px); } }
+        .prompt-bob { animation: bob 1.4s ease-in-out infinite; }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== KANVAS DUNIA 3D ==================== -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- ==================== LAYAR 1: IDENTITAS & PILIH KARAKTER ==================== -->
+    <section id="setupScreen" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/80 backdrop-blur-sm overflow-y-auto">
+        <div class="w-full max-w-3xl bg-slate-900/95 border-2 border-indigo-500/40 rounded-3xl shadow-2xl overflow-hidden my-auto">
+            <div class="bg-gradient-to-r from-indigo-600 via-blue-600 to-emerald-600 p-5 sm:p-7 text-center relative overflow-hidden">
+                <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase text-amber-200 mb-2">
+                    <span>🏫</span> SD Muhammadiyah GKB Gresik • Pendidikan Pancasila Kelas 5
+                </div>
+                <h1 class="text-2xl sm:text-4xl font-bold text-white tracking-tight drop-shadow">
+                    Kota Norma 3D: Misi Warga Berkemajuan
+                </h1>
+                <p class="text-xs sm:text-sm text-blue-100 mt-1.5 max-w-xl mx-auto">
+                    Jelajahi kota 3D dengan berjalan kaki atau bersepeda, patuhi lampu lalu lintas dan zebra cross, lalu selesaikan misi penerapan norma secara berurutan untuk meraih Sertifikat Penghargaan!
+                </p>
+            </div>
+
+            <div class="p-5 sm:p-7 space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="inputPlayerName" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                            1. Nama Lengkap Siswa <span class="text-rose-400">*</span>
+                        </label>
+                        <input id="inputPlayerName" type="text" maxlength="32" placeholder="Ketik nama lengkapmu..."
+                            class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400 text-sm font-semibold">
+                    </div>
+                    <div>
+                        <label for="inputPlayerClass" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                            2. Kelas <span class="text-rose-400">*</span>
+                        </label>
+                        <input id="inputPlayerClass" type="text" maxlength="24" placeholder="Ketik kelasmu (contoh: 5 Al-Khawarizmi)..."
+                            class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 focus:outline-none focus:border-amber-400 text-sm font-semibold">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
+                        3. Pilih Karakter Petualangmu
+                    </label>
+                    <div class="grid grid-cols-2 gap-3 sm:gap-4">
+                        <button type="button" id="cardCharBoy" onclick="selectCharacter('boy')"
+                            class="char-card selected flex flex-col items-center p-4 rounded-2xl bg-slate-800/90 border-2 border-slate-700 text-center cursor-pointer">
+                            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-sky-500/20 border border-sky-400/40 flex items-center justify-center mb-2">
+                                <svg viewBox="0 0 80 80" class="w-14 h-14">
+                                    <circle cx="40" cy="40" r="36" fill="#0ea5e9" opacity="0.2"/>
+                                    <rect x="24" y="48" width="32" height="24" rx="10" fill="#2563eb"/>
+                                    <path d="M34 48 L40 58 L46 48 Z" fill="#ffffff"/>
+                                    <circle cx="40" cy="32" r="15" fill="#fed7aa"/>
+                                    <path d="M25 28 Q26 14 40 14 Q54 14 55 28 Q48 22 40 23 Q32 22 25 28 Z" fill="#1e293b"/>
+                                    <circle cx="35" cy="32" r="2" fill="#0f172a"/>
+                                    <circle cx="45" cy="32" r="2" fill="#0f172a"/>
+                                    <path d="M35 38 Q40 42 45 38" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <span class="font-game text-base sm:text-lg font-bold text-white">Anak Laki-laki</span>
+                            <span class="text-[11px] text-sky-300 mt-0.5">Seragam Rapi &amp; Sigap</span>
+                        </button>
+
+                        <button type="button" id="cardCharGirl" onclick="selectCharacter('girl')"
+                            class="char-card flex flex-col items-center p-4 rounded-2xl bg-slate-800/90 border-2 border-slate-700 text-center cursor-pointer">
+                            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-pink-500/20 border border-pink-400/40 flex items-center justify-center mb-2">
+                                <svg viewBox="0 0 80 80" class="w-14 h-14">
+                                    <circle cx="40" cy="40" r="36" fill="#ec4899" opacity="0.2"/>
+                                    <path d="M22 34 Q22 14 40 14 Q58 14 58 34 L61 66 Q40 72 19 66 Z" fill="#f43f5e"/>
+                                    <circle cx="40" cy="33" r="14" fill="#fed7aa"/>
+                                    <circle cx="35" cy="33" r="2" fill="#0f172a"/>
+                                    <circle cx="45" cy="33" r="2" fill="#0f172a"/>
+                                    <path d="M35 39 Q40 43 45 39" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                    <path d="M26 52 Q40 58 54 52 L56 70 L24 70 Z" fill="#be123c"/>
+                                </svg>
+                            </div>
+                            <span class="font-game text-base sm:text-lg font-bold text-white">Anak Perempuan</span>
+                            <span class="text-[11px] text-pink-300 mt-0.5">Santun &amp; Berkemajuan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] text-slate-300">
+                    <div class="p-3 rounded-xl bg-slate-800/70 border border-slate-700">
+                        <p class="font-bold text-amber-300 mb-1">⌨️ Laptop / Komputer</p>
+                        <p>WASD / Panah: berjalan • Shift: lari • Spasi: lompat</p>
+                        <p>E: masuk lokasi misi • F: naik/turun sepeda</p>
+                        <p>Seret mouse: putar kamera • Scroll: zoom • M: daftar misi</p>
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-800/70 border border-slate-700">
+                        <p class="font-bold text-amber-300 mb-1">📱 Tablet / HP</p>
+                        <p>Joystick kiri: berjalan / mengayuh sepeda</p>
+                        <p>Tombol kanan: Aksi, Lompat, Sepeda</p>
+                        <p>Geser layar: putar kamera</p>
+                    </div>
+                </div>
+
+                <div id="setupError" class="hidden text-xs font-semibold text-rose-300 bg-rose-950/80 border border-rose-700 rounded-xl px-3.5 py-2.5">
+                    Mohon isi nama lengkap dan kelasmu terlebih dahulu sebelum memulai permainan!
+                </div>
+
+                <div class="pt-1 flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <p class="text-xs text-slate-400">
+                        💡 Kamu akan mulai di halaman aman <strong class="text-sky-300">Pos Polisi Kebomas</strong>, di dekat sepedamu.
+                    </p>
+                    <button type="button" onclick="startGame()"
+                        class="game-btn w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-game font-bold text-base sm:text-lg flex items-center justify-center gap-2 cursor-pointer">
+                        <span>🚀</span> Mulai Jelajah Kota Norma
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== HUD (TAMPILAN DI ATAS DUNIA 3D) ==================== -->
+    <div id="hud" class="fixed inset-0 z-20 pointer-events-none">
+
+        <!-- Identitas Pemain (kiri atas) -->
+        <div class="absolute top-3 left-3 hud-panel rounded-2xl px-3 py-2 flex items-center gap-2.5 pointer-events-auto max-w-[46vw]">
+            <div id="hudAvatarBadge" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-xl shrink-0">👦</div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                    <span id="hudPlayerName" class="font-bold text-xs sm:text-sm text-white truncate">Siswa</span>
+                    <span id="hudPlayerClass" class="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-indigo-500/25 text-indigo-300 border border-indigo-400/30">Kelas 5</span>
+                </div>
+                <p class="text-[10px] text-slate-400 hidden sm:block">SD Muhammadiyah GKB Gresik</p>
+            </div>
+        </div>
+
+        <!-- Statistik & Tombol (kanan atas) -->
+        <div class="absolute top-3 right-3 flex items-center gap-1.5 sm:gap-2 pointer-events-auto">
+            <div class="hud-panel px-2.5 py-1.5 rounded-xl text-center">
+                <span class="block text-[9px] uppercase tracking-wider text-slate-400">Skor Etika</span>
+                <span id="hudScore" class="font-game text-sm sm:text-base font-bold text-emerald-400">100</span>
+            </div>
+            <div class="hud-panel px-2.5 py-1.5 rounded-xl text-center">
+                <span class="block text-[9px] uppercase tracking-wider text-slate-400">Misi</span>
+                <span id="hudProgress" class="font-game text-sm sm:text-base font-bold text-amber-400">0 / 4</span>
+            </div>
+            <button type="button" onclick="toggleMissionPanel()" title="Daftar Misi (M)"
+                class="game-btn px-2.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold cursor-pointer">📋<span class="hidden lg:inline"> Misi</span></button>
+            <button type="button" onclick="openSummaryModal()" title="Rapor & Sertifikat"
+                class="game-btn px-2.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold cursor-pointer">🏆<span class="hidden lg:inline"> Rapor</span></button>
+            <button type="button" onclick="openTeacherModal()" title="Panel Guru"
+                class="game-btn px-2.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold cursor-pointer">⚙️<span class="hidden lg:inline"> Guru</span></button>
+            <button type="button" onclick="resetGameStateOnly(); showToast('🔄','Permainan Diulang','Soal baru telah diacak. Mulai lagi dari Pos Polisi Kebomas.');" title="Ulangi Game"
+                class="game-btn px-2.5 py-2 rounded-xl bg-rose-600/90 hover:bg-rose-500 text-white text-xs font-bold cursor-pointer">🔄</button>
+        </div>
+
+        <!-- Banner Target Misi (tengah atas) -->
+        <div id="activeObjectiveBanner" class="absolute left-1/2 -translate-x-1/2 top-[64px] md:top-3 w-[94vw] md:w-auto md:max-w-[44vw] hud-panel rounded-2xl px-3.5 py-2 flex items-center gap-2.5 pointer-events-auto">
+            <span id="objIcon" class="text-2xl">🕌</span>
+            <div class="min-w-0">
+                <span class="text-[9px] font-bold uppercase tracking-wider text-amber-300">Target Misi Saat Ini</span>
+                <h2 id="objTitle" class="text-xs sm:text-sm font-bold text-white leading-snug">Tahap 1: Menuju Masjid At-Taqwa (Norma Agama)</h2>
+            </div>
+            <span id="objDistance" class="ml-auto text-[11px] font-bold text-amber-300 bg-slate-950/60 px-2 py-1 rounded-lg border border-slate-700 whitespace-nowrap">-- m</span>
+        </div>
+
+        <!-- Toast Notifikasi -->
+        <div id="toastBox" class="hidden absolute top-[120px] md:top-[76px] left-1/2 -translate-x-1/2 w-[92vw] sm:w-[420px] p-3.5 rounded-2xl bg-rose-950/95 border border-rose-500 shadow-xl backdrop-blur-md pointer-events-auto">
+            <div class="flex items-start gap-2.5">
+                <span id="toastIcon" class="text-2xl">🚨</span>
+                <div class="flex-1">
+                    <h4 id="toastTitle" class="text-xs sm:text-sm font-bold text-rose-200">Peringatan Norma</h4>
+                    <p id="toastMessage" class="text-xs text-rose-100/90 mt-0.5 leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lampu Lalu Lintas + Peta Mini (kiri bawah) -->
+        <div id="mapCluster" class="absolute left-3 bottom-3 flex flex-col gap-2 pointer-events-auto">
+            <div id="trafficWidget" class="hud-panel rounded-2xl p-2.5 text-[11px] space-y-1.5 w-[190px]"></div>
+            <div id="bikeInfo" class="hidden hud-panel rounded-xl px-2.5 py-1.5 text-[11px] font-bold text-sky-200 w-[190px]"></div>
+            <div class="hud-panel rounded-3xl p-1.5 w-fit">
+                <canvas id="minimap" width="200" height="200" class="rounded-[20px]"></canvas>
+            </div>
+        </div>
+
+        <!-- Tombol Masuk Zona Misi -->
+        <div id="enterZonePrompt" class="hidden absolute bottom-24 md:bottom-8 left-1/2 prompt-bob pointer-events-auto" style="transform: translate(-50%,0)">
+            <button type="button" id="btnEnterZone" onclick="triggerActiveMissionModal()"
+                class="game-btn px-5 py-3 rounded-2xl bg-amber-400 text-slate-950 font-game font-bold text-sm sm:text-base flex items-center gap-2 shadow-xl cursor-pointer whitespace-nowrap">
+                <span>✨</span> <span id="enterZoneText">Masuk Lokasi Misi (E / Spasi)</span>
+            </button>
+        </div>
+
+        <!-- Petunjuk Kontrol (kanan bawah, desktop) -->
+        <div class="desktop-only absolute right-3 bottom-3 hud-panel rounded-2xl px-3 py-2 text-[10.5px] text-slate-300 space-y-0.5 pointer-events-auto max-w-[300px]">
+            <p class="font-bold text-amber-300">🎮 Kontrol</p>
+            <p><b>WASD/Panah</b> jalan • <b>Shift</b> lari • <b>Spasi</b> lompat</p>
+            <p><b>E</b> masuk misi • <b>F</b> naik/turun sepeda • <b>C</b> kamera</p>
+            <p><b>Seret mouse</b> putar kamera • <b>Scroll</b> zoom • <b>M</b> misi</p>
+        </div>
+
+        <!-- Panel Daftar Misi (kanan) -->
+        <aside id="missionPanel" class="hidden absolute right-3 top-[72px] w-[300px] max-w-[88vw] max-h-[calc(100vh-200px)] overflow-y-auto hud-panel rounded-3xl p-3.5 space-y-3 pointer-events-auto">
+            <div class="flex items-center justify-between border-b border-slate-700 pb-2">
+                <div>
+                    <h3 class="font-game text-lg font-bold text-white">Urutan Misi Norma</h3>
+                    <p class="text-[11px] text-slate-400">Selesaikan berurutan. Klik misi aktif untuk mengarahkan kamera.</p>
+                </div>
+                <button type="button" onclick="toggleMissionPanel()" class="text-slate-400 hover:text-white text-lg font-bold px-1 cursor-pointer">✕</button>
+            </div>
+            <div id="missionSidebarList" class="space-y-2"></div>
+            <div class="p-3 rounded-2xl bg-slate-800/70 border border-slate-700/80 text-[11px] text-slate-300 space-y-1">
+                <p class="font-bold text-amber-300">🚦 Aturan Lalu Lintas Kota Norma:</p>
+                <p>1. Pejalan kaki selalu memakai <strong>Zebra Cross</strong> saat menyeberang.</p>
+                <p>2. Menyeberang hanya saat <strong>lampu kendaraan merah</strong> untuk jalan yang diseberangi.</p>
+                <p>3. Pesepeda memakai <strong>helm SNI</strong>, berjalan di <strong>lajur kiri</strong>, dan berhenti saat <strong>lampu merah</strong>.</p>
+            </div>
+        </aside>
+
+        <!-- Kontrol Layar Sentuh -->
+        <div class="touch-only absolute left-5 bottom-6 pointer-events-auto">
+            <div id="joyBase" class="w-32 h-32 rounded-full bg-slate-900/50 border-2 border-white/25 flex items-center justify-center">
+                <div id="joyKnob" class="w-14 h-14 rounded-full bg-white/70 border-2 border-white shadow-lg"></div>
+            </div>
+        </div>
+        <div class="touch-only absolute right-4 bottom-6 flex-col items-end gap-3 pointer-events-auto">
+            <button type="button" id="btnTouchBike" class="touch-btn w-16 h-16 rounded-full bg-sky-500/85 border-2 border-white/60 text-2xl shadow-lg">🚲</button>
+            <div class="flex gap-3">
+                <button type="button" id="btnTouchJump" class="touch-btn w-16 h-16 rounded-full bg-slate-700/85 border-2 border-white/60 text-xs font-bold shadow-lg">LOMPAT</button>
+                <button type="button" id="btnTouchAction" class="touch-btn w-20 h-20 rounded-full bg-amber-400/90 border-2 border-white/70 text-slate-950 text-sm font-extrabold shadow-lg">AKSI</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL ADEGAN MISI & MULTI-PERTANYAAN ==================== -->
+    <div id="missionModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/80 backdrop-blur-md overflow-y-auto">
+        <div class="w-full max-w-2xl bg-slate-900 border-2 border-indigo-500/40 rounded-3xl shadow-2xl overflow-hidden my-auto">
+            <div id="missionSceneHeader" class="p-5 sm:p-6 bg-gradient-to-r from-emerald-600 to-teal-700 text-white relative">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <span id="modalNormBadge" class="px-3 py-1 rounded-full bg-black/25 text-xs font-bold uppercase tracking-wider">Tahap 1 • Norma Agama</span>
+                    <span id="modalQuestionCounter" class="px-3 py-1 rounded-full bg-white/20 text-xs font-bold">Tantangan 1 dari 2</span>
+                </div>
+                <div class="flex items-center gap-3.5">
+                    <div id="modalSceneIcon" class="w-14 h-14 rounded-2xl bg-white/15 flex items-center justify-center text-3xl shrink-0">🕌</div>
+                    <div>
+                        <h3 id="modalLocationTitle" class="font-game text-xl sm:text-2xl font-bold">Masjid At-Taqwa</h3>
+                        <p id="modalSceneAtmosphere" class="text-xs sm:text-sm text-white/90 mt-0.5">Suasana tenang menjelang waktu salat berjamaah.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="p-5 sm:p-6 space-y-4">
+                <div class="p-4 rounded-2xl bg-slate-800/90 border border-slate-700">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Studi Kasus Perilaku:</span>
+                    <p id="modalScenarioText" class="text-sm sm:text-base text-slate-100 mt-1 leading-relaxed font-medium"></p>
+                </div>
+                <div id="modalOptionsContainer" class="space-y-2.5"></div>
+                <div id="modalFeedbackBox" class="hidden p-4 rounded-2xl border text-sm leading-relaxed">
+                    <h4 id="feedbackTitle" class="font-bold text-base mb-1"></h4>
+                    <p id="feedbackBody" class="text-xs sm:text-sm"></p>
+                </div>
+                <div class="flex items-center justify-between pt-2">
+                    <button type="button" onclick="closeMissionModal()"
+                        class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold cursor-pointer">Tutup Sementara</button>
+                    <button type="button" id="btnNextQuestion" onclick="handleNextQuestionStep()"
+                        class="hidden game-btn px-6 py-2.5 rounded-xl bg-amber-400 text-slate-950 font-game font-bold text-sm cursor-pointer">Lanjut Tantangan Berikutnya ➡️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL RAPOR AKHIR & SERTIFIKAT ==================== -->
+    <div id="summaryModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/90 backdrop-blur-md overflow-y-auto">
+        <div class="w-full max-w-2xl bg-slate-900 border-2 border-amber-400/50 rounded-3xl shadow-2xl overflow-hidden my-auto">
+            <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 p-5 sm:p-6 text-slate-950 text-center">
+                <span class="inline-block px-3 py-1 rounded-full bg-black/15 text-xs font-extrabold uppercase tracking-wider mb-1">Evaluasi Pembelajaran Pendidikan Pancasila</span>
+                <h2 class="font-game text-2xl sm:text-3xl font-bold">Rapor Warga Berkemajuan</h2>
+                <p id="summaryStudentInfo" class="text-xs sm:text-sm font-bold mt-1">Siswa • Kelas 5</p>
+            </div>
+            <div class="p-5 sm:p-6 space-y-4">
+                <div class="grid grid-cols-3 gap-3 text-center">
+                    <div class="p-3 rounded-2xl bg-slate-800 border border-slate-700">
+                        <span class="text-[11px] text-slate-400 block">Skor Akhir</span>
+                        <span id="summaryFinalScore" class="font-game text-2xl font-bold text-emerald-400">100</span>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-800 border border-slate-700">
+                        <span class="text-[11px] text-slate-400 block">Misi Selesai</span>
+                        <span id="summaryMissionsDone" class="font-game text-2xl font-bold text-amber-400">0/4</span>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-800 border border-slate-700">
+                        <span class="text-[11px] text-slate-400 block">Pelanggaran Jalan</span>
+                        <span id="summaryViolations" class="font-game text-2xl font-bold text-rose-400">0</span>
+                    </div>
+                </div>
+                <div id="summaryBreakdown" class="space-y-2"></div>
+                <div id="certificateSection" class="p-4 rounded-2xl bg-emerald-950/60 border border-emerald-500/40 text-center space-y-3">
+                    <p id="certificateStatusText" class="text-xs sm:text-sm text-emerald-200 font-medium leading-relaxed">
+                        Selesaikan seluruh misi untuk membuka dan mengunduh Sertifikat Penghargaan dari SD MUHAMMADIYAH GKB GRESIK!
+                    </p>
+                    <div id="certPreviewWrapper" class="hidden max-w-md mx-auto rounded-xl overflow-hidden border-2 border-amber-400/70 shadow-lg bg-amber-50">
+                        <img id="certPreviewImage" alt="Pratinjau Sertifikat Penghargaan" class="w-full h-auto block">
+                    </div>
+                    <button type="button" id="btnDownloadCert" onclick="downloadCertificatePNG()"
+                        class="hidden game-btn mx-auto px-6 py-3 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-400 text-slate-950 font-game font-bold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer">
+                        <span>🏅</span> Unduh Sertifikat Penghargaan (PNG)
+                    </button>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+                    <button type="button" onclick="copyReportText()"
+                        class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold cursor-pointer">📋 Salin Rekap Nilai</button>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="closeSummaryModal()"
+                            class="px-4 py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold cursor-pointer">Kembali ke Kota</button>
+                        <button type="button" onclick="closeSummaryModal(); resetGameStateOnly();"
+                            class="game-btn px-4 py-2.5 rounded-xl bg-amber-400 text-slate-950 text-xs font-bold cursor-pointer">🔄 Main Lagi (Soal Baru)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL PANEL GURU (BANK SOAL JSON) ==================== -->
+    <div id="teacherModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/90 backdrop-blur-md overflow-y-auto">
+        <div class="w-full max-w-2xl bg-slate-900 border border-slate-700 rounded-3xl shadow-2xl p-5 sm:p-6 space-y-4 my-auto">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div>
+                    <h3 class="font-game text-xl font-bold text-white">Panel Guru: Bank Skenario Norma (JSON)</h3>
+                    <p class="text-xs text-slate-400">Mendukung Pembelajaran Berdiferensiasi &amp; Replikasi OMBN 2027</p>
+                </div>
+                <button type="button" onclick="closeTeacherModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2 cursor-pointer">✕</button>
+            </div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+                Guru dapat menyesuaikan studi kasus di bawah ini sesuai tingkat literasi kelas (diferensiasi konten). Setiap kali permainan dimulai ulang, sistem otomatis mengacak soal dari bank data ini.
+                Kota 3D menyediakan <strong>4 lokasi misi</strong>; bentuk gedung otomatis mengikuti jenis norma (agama → masjid, kesusilaan → sekolah, kesopanan → taman, hukum → pos polisi).
+            </p>
+            <textarea id="jsonEditorArea" rows="10"
+                class="w-full p-3 rounded-2xl bg-slate-950 border border-slate-700 text-emerald-300 font-mono text-xs focus:outline-none focus:border-amber-400"></textarea>
+            <div class="flex items-center justify-end gap-2">
+                <button type="button" onclick="closeTeacherModal()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Batal</button>
+                <button type="button" onclick="applyCustomJSON()" class="game-btn px-5 py-2 rounded-xl bg-emerald-500 text-slate-950 text-xs font-bold cursor-pointer">💾 Simpan &amp; Terapkan Soal</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kanvas Tersembunyi untuk Render Sertifikat PNG Resolusi Tinggi -->
+    <canvas id="certificateCanvas" width="1200" height="850" class="hidden"></canvas>
+
+    <script>
+        // ==================== 1. BANK DATA MISI & VARIASI PERTANYAAN ====================
+        const DEFAULT_MISSIONS_DATA = [
+            {
+                id: "norma_agama",
+                order: 1,
+                normType: "Norma Agama",
+                locationName: "Masjid At-Taqwa",
+                icon: "🕌",
+                colorTheme: "from-emerald-600 to-teal-700",
+                badgeBg: "bg-emerald-500/20 text-emerald-300 border-emerald-400/30",
+                atmosphere: "Azan berkumandang merdu di Masjid At-Taqwa. Warga sekitar bersiap menunaikan ibadah dengan khusyuk.",
+                questionPool: [
+                    {
+                        scenario: "Kamu sedang bermain bersama teman di sekitar Masjid At-Taqwa ketika azan berkumandang dan jamaah mulai beribadah. Sikap yang mencerminkan Norma Agama adalah...",
+                        options: [
+                            { text: "Menghentikan permainan sejenak, mengecilkan suara, dan segera bersiap beribadah", isCorrect: true, feedback: "Tepat sekali! Mengutamakan ibadah dan menjaga ketenangan di sekitar rumah ibadah adalah wujud ketaatan pada Norma Agama." },
+                            { text: "Tetap berteriak-teriak bermain bola di teras masjid karena tanggung", isCorrect: false, feedback: "Pelanggaran Norma Agama & Kesopanan: Mengganggu kekhusyukan ibadah menimbulkan dosa dan sanksi teguran pengurus masjid (-10 Poin)." },
+                            { text: "Menyalakan musik keras-keras dari ponsel di halaman masjid", isCorrect: false, feedback: "Pelanggaran Norma Agama: Perilaku tersebut tidak menghormati waktu ibadah dan mendapat sanksi moral serta teguran (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Saat merapikan sandal di rak Masjid At-Taqwa, kamu melihat sandal jamaah lain berantakan di jalan masuk. Apa yang sebaiknya kamu lakukan?",
+                        options: [
+                            { text: "Membantu merapikan sandal ke rak agar jamaah nyaman melangkah", isCorrect: true, feedback: "Luar biasa! Berbuat kebajikan dan memudahkan orang lain beribadah merupakan pengamalan nilai Norma Agama." },
+                            { text: "Menendang sandal tersebut ke pinggir agar tidak menghalangi langkahmu", isCorrect: false, feedback: "Pelanggaran Norma Agama: Merusak atau memperlakukan barang orang lain dengan kasar bertentangan dengan ajaran agama (-10 Poin)." },
+                            { text: "Membiarkannya saja sambil menertawakan pemilik sandal", isCorrect: false, feedback: "Pelanggaran Norma Agama & Kesopanan: Sikap acuh dan mengejek sesama bertentangan dengan akhlak mulia (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Kamu menemukan uang infak terjatuh di dekat kotak amal Masjid At-Taqwa dan tidak ada orang yang melihat. Tindakan yang sesuai Norma Agama adalah...",
+                        options: [
+                            { text: "Memasukkannya ke dalam kotak amal Masjid At-Taqwa dengan jujur", isCorrect: true, feedback: "Hebat! Kejujuran di tempat sepi membuktikan keyakinan bahwa Tuhan Maha Melihat." },
+                            { text: "Mengambil uang tersebut untuk membeli jajanan setelah keluar masjid", isCorrect: false, feedback: "Pelanggaran Norma Agama & Hukum: Mengambil hak yang bukan milik kita merupakan perbuatan dosa dan melanggar aturan (-10 Poin)." },
+                            { text: "Menyembunyikannya di saku baju agar tidak diketahui teman", isCorrect: false, feedback: "Pelanggaran Norma Agama: Ketidakjujuran mendatangkan dosa dan penyesalan batin (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Ketika mengikuti kajian anak di Masjid At-Taqwa, teman di sebelahmu mengajak mengobrol keras saat ustaz sedang menjelaskan materi. Sikapmu adalah...",
+                        options: [
+                            { text: "Memberi isyarat lembut agar tenang dan kembali menyimak nasihat dengan santun", isCorrect: true, feedback: "Sangat baik! Menjaga adab dalam majelis ilmu adalah bagian penting dari Norma Agama." },
+                            { text: "Ikut mengobrol dan bercanda keras sampai mengganggu jamaah lain", isCorrect: false, feedback: "Pelanggaran Norma Agama: Tidak menjaga adab di tempat ibadah mendapat teguran dari pembina masjid (-10 Poin)." },
+                            { text: "Memarahi teman dengan suara berteriak di tengah kajian", isCorrect: false, feedback: "Pelanggaran Norma Agama & Kesopanan: Menegur dengan berteriak justru menambah kegaduhan di dalam masjid (-10 Poin)." }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: "norma_kesusilaan",
+                order: 2,
+                normType: "Norma Kesusilaan",
+                locationName: "SD MUGEB",
+                icon: "🏫",
+                colorTheme: "from-blue-600 to-indigo-700",
+                badgeBg: "bg-blue-500/20 text-blue-300 border-blue-400/30",
+                atmosphere: "Suasana belajar aktif di SD MUGEB (SD Muhammadiyah GKB Gresik). Kejujuran dan hati nurani diuji di sini.",
+                questionPool: [
+                    {
+                        scenario: "Saat ulangan Pendidikan Pancasila di kelas SD MUGEB, kamu lupa rumus jawaban dan melihat buku catatan teman di sebelahmu terbuka. Hati nuranimu menuntunmu untuk...",
+                        options: [
+                            { text: "Menutup pandangan dari buku teman dan mengerjakan semampunya dengan jujur", isCorrect: true, feedback: "Luar biasa! Kejujuran berasal dari suara hati nurani manusia, itulah inti Norma Kesusilaan." },
+                            { text: "Menyalin jawaban teman diam-diam agar mendapat nilai 100", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan: Menyontek menimbulkan rasa bersalah, gelisah, dan ketidakjujuran (-10 Poin)." },
+                            { text: "Memaksa teman membisikkan seluruh jawaban soal", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan: Memaksakan kehendak dan berbuat curang merusak integritas diri (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Kamu tidak sengaja menyenggol botol minum teman di meja kelas SD MUGEB hingga jatuh dan tutupnya retak. Sikap yang sesuai Norma Kesusilaan adalah...",
+                        options: [
+                            { text: "Segera mengakui kesalahan, meminta maaf dengan tulus, dan membantu membersihkannya", isCorrect: true, feedback: "Tepat sekali! Berani mengakui kesalahan adalah wujud tanggung jawab hati nurani." },
+                            { text: "Pura-pura tidak tahu dan menyalahkan siswa lain yang lewat", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan: Berbohong dan menuduh orang lain menimbulkan penyesalan dan hilangnya kepercayaan teman (-10 Poin)." },
+                            { text: "Menyembunyikan botol tersebut di bawah meja agar tidak ketahuan", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan: Menghindari tanggung jawab bertentangan dengan suara hati yang jujur (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Di koridor SD MUGEB, kamu menemukan tempat pensil lengkap berisi alat tulis tanpa nama pemiliknya. Keputusan paling tepat berdasarkan Norma Kesusilaan adalah...",
+                        options: [
+                            { text: "Menyerahkannya kepada guru piket atau bagian informasi sekolah agar diumumkan", isCorrect: true, feedback: "Hebat! Mengembalikan barang temuan mencerminkan kejujuran dan empati tinggi." },
+                            { text: "Membawanya pulang karena menganggap itu rezeki tak terduga", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan: Mengambil barang yang bukan haknya membuat hati tidak tenang (-10 Poin)." },
+                            { text: "Membagikan isi pensilnya kepada teman-teman dekatmu", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan: Barang temuan tetap wajib dikembalikan kepada pemilik aslinya (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Seorang teman baru di kelas SD MUGEB tampak kesulitan membawa tumpukan buku paket menuju perpustakaan. Suara hatimu mendorongmu untuk...",
+                        options: [
+                            { text: "Menawarkan bantuan membawakan sebagian buku dengan senang hati", isCorrect: true, feedback: "Sangat terpuji! Empati dan kepedulian terhadap sesama adalah pancaran Norma Kesusilaan." },
+                            { text: "Menertawakannya saat buku-buku itu hampir terjatuh", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan: Menertawakan kesulitan orang lain melukai perasaan sesama (-10 Poin)." },
+                            { text: "Sengaja menghalangi jalannya di depan pintu kelas", isCorrect: false, feedback: "Pelanggaran Norma Kesusilaan & Kesopanan: Perilaku tersebut merugikan teman dan dijauhi pergaulan (-10 Poin)." }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: "norma_kesopanan",
+                order: 3,
+                normType: "Norma Kesopanan",
+                locationName: "Taman Bundaran GKB",
+                icon: "🌳",
+                colorTheme: "from-amber-600 to-orange-700",
+                badgeBg: "bg-amber-500/20 text-amber-300 border-amber-400/30",
+                atmosphere: "Taman Bundaran GKB ramai dikunjungi warga, orang tua, dan anak-anak yang bersantai sore hari.",
+                questionPool: [
+                    {
+                        scenario: "Kamu berjalan di jalur pejalan kaki Taman Bundaran GKB dan melewati sekelompok orang tua yang sedang duduk berbincang. Perilaku yang sesuai Norma Kesopanan adalah...",
+                        options: [
+                            { text: "Berjalan pelan, sedikit menundukkan badan, dan mengucapkan permisi dengan ramah", isCorrect: true, feedback: "Sangat santun! Menghormati orang yang lebih tua di ruang publik adalah ciri utama Norma Kesopanan." },
+                            { text: "Berlari kencang menerobos di tengah-tengah mereka tanpa permisi", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan: Sikap tidak sopan memicu teguran dan pandangan kurang baik dari warga sekitar (-10 Poin)." },
+                            { text: "Berteriak memanggil teman dari kejauhan tepat di dekat telinga mereka", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan: Mengganggu kenyamanan orang lain di tempat umum berakibat teguran sosial (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Di dekat Taman Bundaran GKB terdapat stan minuman segar dengan antrean panjang pengunjung. Sikap yang mencerminkan Norma Kesopanan adalah...",
+                        options: [
+                            { text: "Berdiri mengantre dengan tertib di barisan paling belakang sesuai urutan", isCorrect: true, feedback: "Tepat sekali! Budaya antre menunjukkan penghargaan terhadap hak dan waktu orang lain." },
+                            { text: "Menyerobot langsung ke depan karena merasa sudah sangat haus", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan: Menyerobot antrean mendapat teguran langsung dari pengunjung lain (-10 Poin)." },
+                            { text: "Mendorong anak yang lebih kecil agar keluar dari barisan antrean", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan & Kesusilaan: Sikap kasar di depan umum melanggar tata krama masyarakat (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Seorang petugas kebersihan Taman Bundaran GKB baru saja menyapu daun kering. Kamu baru saja selesai makan camilan kemasan. Tindakan sopan yang tepat adalah...",
+                        options: [
+                            { text: "Membuang bungkus camilan ke tempat sampah dan mengucapkan terima kasih kepada petugas", isCorrect: true, feedback: "Luar biasa! Menghargai jerih payah petugas kebersihan dan menjaga etika lingkungan sangat terpuji." },
+                            { text: "Menjatuhkan bungkus plastik tepat di area yang baru disapu", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan & Hukum: Tidak menghargai pekerjaan orang lain dan mengotori fasilitas umum (-10 Poin)." },
+                            { text: "Menyelipkan sampah di sela-sela bangku taman agar tidak terlihat", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan: Mengotori ruang bersama merugikan pengunjung taman lainnya (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Saat bertemu tetangga atau guru di Taman Bundaran GKB, bagaimana cara menyapa yang paling sesuai dengan Norma Kesopanan?",
+                        options: [
+                            { text: "Tersenyum, mengucapkan salam dengan suara jelas dan santun", isCorrect: true, feedback: "Bagus sekali! Menyapa dengan salam mempererat kerukunan warga." },
+                            { text: "Membuang muka dan pura-pura tidak mengenal agar tidak perlu menyapa", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan: Bersikap acuh terhadap orang yang dikenal dianggap kurang ramah di masyarakat (-10 Poin)." },
+                            { text: "Memanggil nama guru tanpa sebutan Bapak/Ibu seperti memanggil teman sebaya", isCorrect: false, feedback: "Pelanggaran Norma Kesopanan: Tata krama berbahasa kepada guru harus menggunakan panggilan hormat (-10 Poin)." }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: "norma_hukum",
+                order: 4,
+                normType: "Norma Hukum",
+                locationName: "Pos Polisi Kebomas",
+                icon: "🚓",
+                colorTheme: "from-rose-600 to-red-700",
+                badgeBg: "bg-rose-500/20 text-rose-300 border-rose-400/30",
+                atmosphere: "Petugas di Pos Polisi Kebomas memantau ketertiban lalu lintas dan kepatuhan warga terhadap aturan negara.",
+                questionPool: [
+                    {
+                        scenario: "Petugas Pos Polisi Kebomas menjelaskan aturan keselamatan jalan raya. Saat lampu lalu lintas menyala MERAH untuk kendaraan dan kamu ingin menyeberang, tindakan yang sesuai Norma Hukum adalah...",
+                        options: [
+                            { text: "Menyeberang melalui garis Zebra Cross setelah memastikan semua kendaraan berhenti", isCorrect: true, feedback: "Tepat sekali! Mematuhi rambu lalu lintas dan Zebra Cross adalah kewajiban hukum demi keselamatan bersama." },
+                            { text: "Menyeberang di sembarang tempat sambil berlari di antara mobil", isCorrect: false, feedback: "Pelanggaran Norma Hukum: Melanggar aturan penyeberangan membahayakan keselamatan dan dikenai sanksi tegas petugas (-10 Poin)." },
+                            { text: "Tetap menyeberang saat lampu kendaraan menyala hijau", isCorrect: false, feedback: "Pelanggaran Norma Hukum: Mengabaikan lampu lalu lintas melanggar Undang-Undang Lalu Lintas (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Ayahmu mengantar ke sekolah menggunakan sepeda motor melewati Pos Polisi Kebomas. Berdasarkan Norma Hukum lalu lintas, perlengkapan wajib yang harus dipakai adalah...",
+                        options: [
+                            { text: "Memakai helm berstandar SNI dengan tali pengait terkunci rapat untuk pengendara dan pembonceng", isCorrect: true, feedback: "Benar! Penggunaan helm SNI wajib secara hukum untuk melindungi keselamatan kepala." },
+                            { text: "Hanya ayah yang memakai helm, sedangkan penumpang anak-anak tidak perlu", isCorrect: false, feedback: "Pelanggaran Norma Hukum: Baik pengendara maupun penumpang wajib memakai helm SNI dan dapat dikenai tilang (-10 Poin)." },
+                            { text: "Menggunakan topi biasa sebagai pengganti helm karena jarak sekolah dekat", isCorrect: false, feedback: "Pelanggaran Norma Hukum: Topi tidak memenuhi standar keselamatan hukum jalan raya (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Di dekat Pos Polisi Kebomas terdapat rambu dilarang parkir di bahu jalan utama. Namun ada pengendara yang berhenti lama di sana hingga menimbulkan kemacetan. Menurut Norma Hukum, konsekuensinya adalah...",
+                        options: [
+                            { text: "Petugas berwenang memberikan teguran resmi dan surat tilang karena melanggar rambu", isCorrect: true, feedback: "Tepat! Norma Hukum bersifat tegas, memaksa, dan memiliki sanksi nyata dari aparat berwenang." },
+                            { text: "Pengendara bebas parkir selama menyalakan lampu hazard", isCorrect: false, feedback: "Pelanggaran Norma Hukum: Rambu larangan parkir tetap berlaku dan pelanggarnya dikenai sanksi hukum (-10 Poin)." },
+                            { text: "Tidak ada sanksi apa pun karena jalan raya milik bersama", isCorrect: false, feedback: "Pelanggaran Norma Hukum: Justru karena jalan milik bersama, aturan hukum ditegakkan agar ketertiban terjaga (-10 Poin)." }
+                        ]
+                    },
+                    {
+                        scenario: "Mengapa Norma Hukum memiliki sanksi yang paling tegas dibandingkan norma lainnya di lingkungan masyarakat?",
+                        options: [
+                            { text: "Karena dibuat oleh lembaga negara yang berwenang untuk menjamin ketertiban dan keadilan seluruh warga", isCorrect: true, feedback: "Sempurna! Pemahamanmu tentang hakikat dan fungsi Norma Hukum sangat mendalam." },
+                            { text: "Karena hanya berlaku bagi pengendara kendaraan bermotor saja", isCorrect: false, feedback: "Kurang tepat: Norma Hukum berlaku mengikat bagi seluruh warga negara tanpa terkecuali (-10 Poin)." },
+                            { text: "Karena sanksinya hanya berupa rasa malu tanpa aturan tertulis", isCorrect: false, feedback: "Kurang tepat: Rasa malu adalah sanksi Norma Kesusilaan/Kesopanan, sedangkan Norma Hukum memiliki aturan tertulis dan sanksi tegas (-10 Poin)." }
+                        ]
+                    }
+                ]
+            }
+        ];
+
+        // ==================== 2. STATE GLOBAL PERMAINAN ====================
+        let playerProfile = { name: "Siswa", className: "Kelas 5", gender: "boy" };
+        let currentSourceData = DEFAULT_MISSIONS_DATA;
+        let missions = [];
+        let currentUnlockedOrder = 1;
+        let playerScore = 100;
+        let trafficViolations = 0;
+        let missionResults = {};
+        let isGameStarted = false;
+        let isModalOpen = false;
+        let lastViolationTime = 0;
+
+        let activeMissionObj = null;
+        let currentQuestionIdx = 0;
+        let currentMissionMistakes = 0;
+        let questionAnswered = false;
+
+        // ==================== 3. MODUL EFEK SUARA (TONE.JS) ====================
+        let lastAudioTime = 0;
+        let audioReady = false;
+        // Browser hanya mengizinkan audio setelah interaksi pengguna (klik/sentuh/tombol).
+        // Audio dinyalakan sekali pada interaksi pertama; sebelum itu tidak ada suara yang diputar.
+        const TONE_URL = "https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js";
+        let toneLoading = false;
+        function unlockAudio() {
+            if (audioReady) return;
+            if (typeof Tone === "undefined") {
+                if (toneLoading) return;
+                toneLoading = true;
+                const sc = document.createElement("script");
+                sc.src = TONE_URL;
+                sc.onload = () => { toneLoading = false; unlockAudio(); };
+                sc.onerror = () => { toneLoading = false; };
+                document.head.appendChild(sc);
+                return;
+            }
+            Tone.start().then(() => {
+                if (Tone.context.state === "running") {
+                    audioReady = true;
+                    ["pointerdown", "keydown", "touchend"].forEach(ev => window.removeEventListener(ev, unlockAudio, true));
+                }
+            }).catch(() => {});
+        }
+        ["pointerdown", "keydown", "touchend"].forEach(ev => window.addEventListener(ev, unlockAudio, true));
+
+        function playSfx(type) {
+            try {
+                if (!audioReady || typeof Tone === "undefined" || Tone.context.state !== "running") return;
+                const synth = type === "honk"
+                    ? new Tone.Synth({ oscillator: { type: "square" }, envelope: { attack: 0.01, release: 0.1 } }).toDestination()
+                    : new Tone.Synth().toDestination();
+                if (type === "honk") synth.volume.value = -14;
+                const now = Math.max(Tone.now(), lastAudioTime + 0.05);
+                lastAudioTime = now;
+
+                if (type === "correct") {
+                    synth.triggerAttackRelease("C5", "16n", now);
+                    synth.triggerAttackRelease("E5", "16n", now + 0.09);
+                    synth.triggerAttackRelease("G5", "8n", now + 0.18);
+                    lastAudioTime = now + 0.25;
+                } else if (type === "wrong") {
+                    synth.triggerAttackRelease("E3", "8n", now);
+                    synth.triggerAttackRelease("C3", "8n", now + 0.12);
+                    lastAudioTime = now + 0.2;
+                } else if (type === "click") {
+                    synth.triggerAttackRelease("G4", "32n", now);
+                } else if (type === "honk") {
+                    synth.triggerAttackRelease("A3", 0.12, now);
+                    synth.triggerAttackRelease("A3", 0.18, now + 0.18);
+                } else if (type === "bell") {
+                    synth.triggerAttackRelease("E6", "32n", now);
+                    synth.triggerAttackRelease("E6", "32n", now + 0.12);
+                }
+                setTimeout(() => { try { synth.dispose(); } catch (e) {} }, 2000);
+            } catch (e) {
+                // Abaikan jika browser memblokir audio sebelum interaksi
+            }
+        }
+
+        function isAllMissionsCompleted() {
+            const completedCount = Object.values(missionResults).filter(r => r.passed).length;
+            return missions.length > 0 && completedCount === missions.length;
+        }
+
+        function getPredicateLabel() {
+            const totalMistakes = Object.values(missionResults).reduce((acc, r) => acc + r.mistakes, 0);
+            if (playerScore === 100 && totalMistakes === 0 && trafficViolations === 0) return "SEMPURNA (Skor 100)";
+            if (playerScore >= 85) return `SANGAT BAIK (Skor ${playerScore})`;
+            return `BAIK & BERKEMAJUAN (Skor ${playerScore})`;
+        }
+
+        function renderCertificateToCanvas() {
+            const certCanvas = document.getElementById("certificateCanvas");
+            const c = certCanvas.getContext("2d");
+            const W = certCanvas.width;
+            const H = certCanvas.height;
+
+            c.fillStyle = "#fffbeb";
+            c.fillRect(0, 0, W, H);
+            c.strokeStyle = "#1e3a8a";
+            c.lineWidth = 22;
+            c.strokeRect(28, 28, W - 56, H - 56);
+            c.strokeStyle = "#d97706";
+            c.lineWidth = 5;
+            c.strokeRect(52, 52, W - 104, H - 104);
+
+            c.fillStyle = "#1e3a8a";
+            c.font = "bold 24px 'Plus Jakarta Sans', sans-serif";
+            c.textAlign = "center";
+            c.fillText("MAJELIS PENDIDIKAN DASAR, MENENGAH, DAN PENDIDIKAN NONFORMAL", W / 2, 125);
+            c.fillStyle = "#b45309";
+            c.font = "800 32px 'Plus Jakarta Sans', sans-serif";
+            c.fillText("SD MUHAMMADIYAH GKB GRESIK", W / 2, 168);
+
+            c.fillStyle = "#0f172a";
+            c.font = "bold 54px 'Fredoka', sans-serif";
+            c.fillText("SERTIFIKAT PENGHARGAAN", W / 2, 260);
+            c.fillStyle = "#475569";
+            c.font = "600 22px 'Plus Jakarta Sans', sans-serif";
+            c.fillText("Diberikan dengan bangga kepada:", W / 2, 320);
+
+            const displayName = (playerProfile.name || "SISWA BERPRESTASI").toUpperCase();
+            c.fillStyle = "#1d4ed8";
+            c.font = "bold 52px 'Fredoka', sans-serif";
+            c.fillText(displayName, W / 2, 395);
+
+            c.strokeStyle = "#d97706";
+            c.lineWidth = 3;
+            c.beginPath();
+            c.moveTo(280, 415);
+            c.lineTo(W - 280, 415);
+            c.stroke();
+
+            c.fillStyle = "#1e293b";
+            c.font = "bold 24px 'Plus Jakarta Sans', sans-serif";
+            c.fillText(`Siswa Kelas ${playerProfile.className || "5"}`, W / 2, 458);
+
+            c.fillStyle = "#334155";
+            c.font = "500 21px 'Plus Jakarta Sans', sans-serif";
+            c.fillText("Telah menyelesaikan seluruh misi eksplorasi edukasi", W / 2, 515);
+            c.font = "bold 23px 'Plus Jakarta Sans', sans-serif";
+            c.fillText("“KOTA NORMA 3D: MISI WARGA BERKEMAJUAN”", W / 2, 550);
+            c.font = "500 20px 'Plus Jakarta Sans', sans-serif";
+            c.fillText(`dengan predikat ${getPredicateLabel()} dalam menerapkan Norma Agama,`, W / 2, 588);
+            c.fillText("Norma Kesusilaan, Norma Kesopanan, dan Norma Hukum dalam kehidupan sehari-hari.", W / 2, 620);
+
+            const todayStr = new Date().toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+            c.fillStyle = "#475569";
+            c.font = "600 18px 'Plus Jakarta Sans', sans-serif";
+            c.fillText(`Gresik, ${todayStr}`, W - 260, 695);
+            c.fillStyle = "#0f172a";
+            c.font = "bold 19px 'Plus Jakarta Sans', sans-serif";
+            c.fillText("Dikeluarkan oleh:", W - 260, 725);
+            c.fillText("SD MUHAMMADIYAH GKB GRESIK", W - 260, 755);
+
+            c.fillStyle = "#f59e0b";
+            c.beginPath();
+            c.arc(240, 718, 46, 0, Math.PI * 2);
+            c.fill();
+            c.fillStyle = "#ffffff";
+            c.font = "bold 16px sans-serif";
+            c.fillText("PELAJAR", 240, 714);
+            c.fillText("BERKEMAJUAN", 240, 734);
+
+            return certCanvas.toDataURL("image/png");
+        }
+
+        function openSummaryModal() {
+            setModalOpen(true);
+            const completedCount = Object.values(missionResults).filter(r => r.passed).length;
+
+            document.getElementById("summaryStudentInfo").textContent = `${playerProfile.name} • ${playerProfile.className} • SD Muhammadiyah GKB Gresik`;
+            document.getElementById("summaryFinalScore").textContent = playerScore;
+            document.getElementById("summaryMissionsDone").textContent = `${completedCount}/${missions.length}`;
+            document.getElementById("summaryViolations").textContent = trafficViolations;
+
+            const breakdownEl = document.getElementById("summaryBreakdown");
+            breakdownEl.innerHTML = "";
+            missions.forEach(m => {
+                const res = missionResults[m.id];
+                const statusBadge = !res
+                    ? `<span class="text-xs font-bold text-slate-400">Belum Dikerjakan</span>`
+                    : res.mistakes === 0
+                    ? `<span class="text-xs font-bold text-emerald-400">Sempurna (0 Kesalahan)</span>`
+                    : `<span class="text-xs font-bold text-amber-400">Tuntas (${res.mistakes} Sanksi Norma)</span>`;
+                breakdownEl.innerHTML += `
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-slate-800/80 border border-slate-700">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-xl">${m.icon}</span>
+                            <div>
+                                <p class="text-xs font-bold text-white">${m.normType}</p>
+                                <p class="text-[11px] text-slate-400">${m.locationName}</p>
+                            </div>
+                        </div>
+                        ${statusBadge}
+                    </div>`;
+            });
+
+            const certStatus = document.getElementById("certificateStatusText");
+            const certPreviewWrap = document.getElementById("certPreviewWrapper");
+            const certPreviewImg = document.getElementById("certPreviewImage");
+            const btnCert = document.getElementById("btnDownloadCert");
+
+            if (isAllMissionsCompleted()) {
+                certPreviewImg.src = renderCertificateToCanvas();
+                certPreviewWrap.classList.remove("hidden");
+                certStatus.innerHTML = `🌟 <strong>SELAMAT, ${escapeHtml(playerProfile.name.toUpperCase())}!</strong> Kamu telah menuntaskan seluruh ${missions.length} misi dengan predikat <strong>${getPredicateLabel()}</strong>. Pratinjau sertifikat resmimu sudah tampil dan siap diunduh!`;
+                btnCert.classList.remove("hidden");
+            } else {
+                certPreviewWrap.classList.add("hidden");
+                certStatus.textContent = `Selesaikan seluruh ${missions.length} misi terlebih dahulu (${completedCount}/${missions.length} selesai) untuk membuka dan mengunduh Sertifikat Penghargaan dari SD MUHAMMADIYAH GKB GRESIK.`;
+                btnCert.classList.add("hidden");
+            }
+            document.getElementById("summaryModal").classList.remove("hidden");
+        }
+
+        function closeSummaryModal() {
+            document.getElementById("summaryModal").classList.add("hidden");
+            setModalOpen(false);
+        }
+
+        function downloadCertificatePNG() {
+            try {
+                const dataUrl = renderCertificateToCanvas();
+                const link = document.createElement("a");
+                const safeName = (playerProfile.name || "siswa").replace(/[^a-z0-9]/gi, "_").toLowerCase();
+                link.download = `Sertifikat_Kota_Norma_${safeName}.png`;
+                link.href = dataUrl;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                playSfx("correct");
+                showToast("🏅", "Sertifikat Berhasil Diunduh!", "Periksa folder Unduhan (Downloads) di perangkatmu.");
+            } catch (err) {
+                showToast("⚠️", "Gagal Mengunduh Otomatis", "Klik kanan atau tekan lama pada gambar pratinjau sertifikat lalu pilih Simpan Gambar.");
+            }
+        }
+
+        function escapeHtml(s) {
+            return String(s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+        }
+
+        // ==================== 4. PENGACAKAN SOAL & PILIHAN JAWABAN ====================
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function buildRandomizedMissions(sourceData) {
+            return sourceData.map(m => {
+                const shuffledPool = shuffleArray(m.questionPool || []);
+                const selectedQuestions = shuffledPool.slice(0, 2).map(q => ({
+                    scenario: q.scenario,
+                    options: shuffleArray(q.options)
+                }));
+                return { ...m, activeQuestions: selectedQuestions };
+            });
+        }
+
+        // ==================== 5. LOGIKA LAYAR IDENTITAS & KARAKTER ====================
+        function selectCharacter(gender) {
+            playerProfile.gender = gender;
+            document.getElementById("cardCharBoy").classList.toggle("selected", gender === "boy");
+            document.getElementById("cardCharGirl").classList.toggle("selected", gender === "girl");
+            rebuildPlayerModel();
+            playSfx("click");
+        }
+
+        function startGame() {
+            const nameInput = document.getElementById("inputPlayerName").value.trim();
+            const classInput = document.getElementById("inputPlayerClass").value.trim();
+            const errorBox = document.getElementById("setupError");
+
+            if (!nameInput || !classInput) {
+                errorBox.classList.remove("hidden");
+                document.getElementById(!nameInput ? "inputPlayerName" : "inputPlayerClass").focus();
+                return;
+            }
+            errorBox.classList.add("hidden");
+
+            playerProfile.name = nameInput;
+            playerProfile.className = classInput;
+
+            document.getElementById("hudPlayerName").textContent = playerProfile.name;
+            document.getElementById("hudPlayerClass").textContent = playerProfile.className;
+            document.getElementById("hudAvatarBadge").textContent = playerProfile.gender === "boy" ? "👦" : "👧";
+
+            document.getElementById("setupScreen").classList.add("hidden");
+            document.activeElement && document.activeElement.blur && document.activeElement.blur();
+            isGameStarted = true;
+            playSfx("correct");
+
+            rebuildPlayerModel();
+            resetGameStateOnly();
+            if (window.innerWidth >= 1024) document.getElementById("missionPanel").classList.remove("hidden");
+            showToast("🚲", "Selamat Datang di Kota Norma 3D!", "Ikuti cahaya kuning di peta mini menuju lokasi misi. Sepedamu terparkir di sebelah kanan (tekan F di dekatnya).");
+        }
+
+        // ==================== 6. DUNIA KOTA 3D ====================
+        const canvas = document.getElementById("gameCanvas");
+        const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+        const scene = new THREE.Scene();
+        const SKY = 0xa8d8f0;
+        scene.background = new THREE.Color(SKY);
+        scene.fog = new THREE.Fog(SKY, 90, 290);
+
+        const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.25, 800);
+
+        scene.add(new THREE.HemisphereLight(0xffffff, 0x5b7d4a, 0.72));
+        const sun = new THREE.DirectionalLight(0xfff1d0, 0.85);
+        sun.castShadow = true;
+        sun.shadow.mapSize.set(2048, 2048);
+        sun.shadow.camera.left = -70; sun.shadow.camera.right = 70;
+        sun.shadow.camera.top = 70; sun.shadow.camera.bottom = -70;
+        sun.shadow.camera.near = 1; sun.shadow.camera.far = 320;
+        sun.shadow.bias = -0.0006;
+        scene.add(sun);
+        scene.add(sun.target);
+        const SUN_OFFSET = new THREE.Vector3(70, 115, 45);
+
+        // ---------- Utilitas material & bentuk ----------
+        const matCache = {};
+        function lam(color) {
+            const k = "l" + color;
+            if (!matCache[k]) matCache[k] = new THREE.MeshLambertMaterial({ color });
+            return matCache[k];
+        }
+        function basic(color) {
+            const k = "b" + color;
+            if (!matCache[k]) matCache[k] = new THREE.MeshBasicMaterial({ color });
+            return matCache[k];
+        }
+        const boxGeo = new THREE.BoxGeometry(1, 1, 1);
+        const cylGeo = new THREE.CylinderGeometry(1, 1, 1, 16);
+        const sphGeo = new THREE.SphereGeometry(1, 18, 12);
+        const domeGeo = new THREE.SphereGeometry(1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2);
+        const coneGeo = new THREE.ConeGeometry(1, 1, 16);
+        const roofGeo = new THREE.CylinderGeometry(1, 1, 1, 3);
+        roofGeo.rotateZ(Math.PI / 2);
+        roofGeo.rotateX(-Math.PI / 2);
+
+        function asMat(color) { return (typeof color === "object") ? color : lam(color); }
+        function addBox(parent, w, h, d, color, x, y, z, opt = {}) {
+            const m = new THREE.Mesh(boxGeo, asMat(color));
+            m.scale.set(w, h, d);
+            m.position.set(x, y + h / 2, z);
+            if (opt.rotY) m.rotation.y = opt.rotY;
+            m.castShadow = opt.cast !== false;
+            m.receiveShadow = opt.receive !== false;
+            parent.add(m);
+            return m;
+        }
+
+        // Rintangan (AABB) untuk tabrakan pemain & sepeda
+        const obstacles = [];
+        const camBlockers = [];
+        let missionObstacles = [];
+        let missionCamBlockers = [];
+        function addObstacle(cx, cz, w, d, list = obstacles) {
+            list.push({ minX: cx - w / 2, maxX: cx + w / 2, minZ: cz - d / 2, maxZ: cz + d / 2 });
+        }
+
+        // RNG berbenih agar kota selalu sama
+        function mulberry32(a) {
+            return function () {
+                a |= 0; a = a + 0x6D2B79F5 | 0;
+                let t = Math.imul(a ^ a >>> 15, 1 | a);
+                t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+                return ((t ^ t >>> 14) >>> 0) / 4294967296;
+            };
+        }
+        const rng = mulberry32(2027);
+
+        // ---------- Tata kota ----------
+        const ROADS = [-90, 0, 90];          // jalan sejajar sumbu X (z = r) & sumbu Z (x = r)
+        const ROAD_HALF = 6;                  // lebar jalan 12 m (2 lajur)
+        const CURB = 0.2;                     // tinggi trotoar
+        const WORLD_HALF = 150;
+        const LOTS = [[-150, -99], [-81, -9], [9, 81], [99, 150]];
+        const worldGroup = new THREE.Group();
+        scene.add(worldGroup);
+
+        const grass = new THREE.Mesh(new THREE.PlaneGeometry(1000, 1000), lam(0x5f9e4a));
+        grass.rotation.x = -Math.PI / 2;
+        grass.position.y = -0.12;
+        grass.receiveShadow = true;
+        scene.add(grass);
+
+        const asphalt = new THREE.Mesh(new THREE.PlaneGeometry(300, 300), lam(0x3d4452));
+        asphalt.rotation.x = -Math.PI / 2;
+        asphalt.position.y = 0;
+        asphalt.receiveShadow = true;
+        scene.add(asphalt);
+
+        function isMissionLot(i, j) { return (i === 1 || i === 2) && (j === 1 || j === 2); }
+
+        LOTS.forEach((lx, i) => LOTS.forEach((lz, j) => {
+            const x0 = Math.max(-WORLD_HALF, lx[0] - 3), x1 = Math.min(WORLD_HALF, lx[1] + 3);
+            const z0 = Math.max(-WORLD_HALF, lz[0] - 3), z1 = Math.min(WORLD_HALF, lz[1] + 3);
+            addBox(worldGroup, x1 - x0, CURB, z1 - z0, 0xb9bdc5, (x0 + x1) / 2, 0, (z0 + z1) / 2, { cast: false });
+            const lot = new THREE.Mesh(new THREE.PlaneGeometry(lx[1] - lx[0], lz[1] - lz[0]), lam(isMissionLot(i, j) ? 0x6fae55 : 0xcfc9bc));
+            lot.rotation.x = -Math.PI / 2;
+            lot.position.set((lx[0] + lx[1]) / 2, CURB + 0.03, (lz[0] + lz[1]) / 2);
+            lot.receiveShadow = true;
+            worldGroup.add(lot);
+        }));
+
+        // Dinding batas dunia (pagar rendah)
+        [[0, -WORLD_HALF, 300, 0.6], [0, WORLD_HALF, 300, 0.6], [-WORLD_HALF, 0, 0.6, 300], [WORLD_HALF, 0, 0.6, 300]].forEach(([x, z, w, d]) => {
+            addBox(worldGroup, w, 1.2, d, 0x94a3b8, x, CURB, z, { cast: false });
+        });
+
+        // ---------- Marka jalan (instanced) ----------
+        function instPlanes(list, color, y) {
+            if (!list.length) return;
+            const geo = new THREE.PlaneGeometry(1, 1);
+            geo.rotateX(-Math.PI / 2);
+            const im = new THREE.InstancedMesh(geo, lam(color), list.length);
+            const m4 = new THREE.Matrix4();
+            list.forEach((p, i) => {
+                m4.makeScale(p.w, 1, p.d);
+                m4.setPosition(p.x, y, p.z);
+                im.setMatrixAt(i, m4);
+            });
+            im.receiveShadow = true;
+            scene.add(im);
+        }
+
+        const dashes = [], zebras = [], stopLines = [];
+        ROADS.forEach(r => {
+            for (let t = -147; t <= 147; t += 6) {
+                if (Math.min(...ROADS.map(ix => Math.abs(t - ix))) > 14) {
+                    dashes.push({ x: t, z: r, w: 3, d: 0.22 });   // jalan sejajar X
+                    dashes.push({ x: r, z: t, w: 0.22, d: 3 });   // jalan sejajar Z
+                }
+            }
+        });
+        ROADS.forEach(ix => ROADS.forEach(iz => {
+            for (let s = -5.2; s <= 5.21; s += 1.3) {
+                // Zebra cross yang menyeberangi jalan sejajar X (di kiri & kanan persimpangan)
+                zebras.push({ x: ix - 8.5, z: iz + s, w: 4, d: 0.7 });
+                zebras.push({ x: ix + 8.5, z: iz + s, w: 4, d: 0.7 });
+                // Zebra cross yang menyeberangi jalan sejajar Z
+                zebras.push({ x: ix + s, z: iz - 8.5, w: 0.7, d: 4 });
+                zebras.push({ x: ix + s, z: iz + 8.5, w: 0.7, d: 4 });
+            }
+            // Garis henti (lalu lintas lajur kiri seperti di Indonesia)
+            stopLines.push({ x: ix - 11, z: iz - 3, w: 0.45, d: 6 });
+            stopLines.push({ x: ix + 11, z: iz + 3, w: 0.45, d: 6 });
+            stopLines.push({ x: ix + 3, z: iz - 11, w: 6, d: 0.45 });
+            stopLines.push({ x: ix - 3, z: iz + 11, w: 6, d: 0.45 });
+        }));
+        instPlanes(dashes, 0xfacc15, 0.04);
+        instPlanes(zebras, 0xf8fafc, 0.045);
+        instPlanes(stopLines, 0xf8fafc, 0.05);
+
+        // ---------- Lampu lalu lintas 3D ----------
+        const LIGHT_ON = { red: 0xff3b3b, yellow: 0xffd02a, green: 0x22e06b };
+        const LIGHT_OFF = { red: 0x3f1010, yellow: 0x3f3208, green: 0x0b351b };
+        const LIGHT_MATS = { h: {}, v: {} };
+        ["h", "v"].forEach(ax => ["red", "yellow", "green"].forEach(c => {
+            LIGHT_MATS[ax][c] = new THREE.MeshBasicMaterial({ color: LIGHT_OFF[c] });
+        }));
+        const lampGeo = new THREE.SphereGeometry(0.17, 12, 8);
+        function buildSignal(x, z, rotY, axis) {
+            const g = new THREE.Group();
+            g.position.set(x, CURB, z);
+            g.rotation.y = rotY;
+            addBox(g, 0.18, 4.6, 0.18, 0x374151, 0, 0, 0);
+            addBox(g, 0.5, 1.6, 0.5, 0x111827, 0.1, 3.9, 0);
+            addBox(g, 0.12, 0.08, 0.6, 0x111827, 0.42, 5.42, 0);
+            ["red", "yellow", "green"].forEach((c, k) => {
+                const s = new THREE.Mesh(lampGeo, LIGHT_MATS[axis][c]);
+                s.position.set(0.37, 5.2 - k * 0.5, 0);
+                g.add(s);
+            });
+            worldGroup.add(g);
+            addObstacle(x, z, 0.35, 0.35);
+        }
+        ROADS.forEach(ix => ROADS.forEach(iz => {
+            buildSignal(ix - 10.5, iz - 7.5, Math.PI, "h");       // untuk kendaraan ke timur
+            buildSignal(ix + 10.5, iz + 7.5, 0, "h");             // untuk kendaraan ke barat
+            buildSignal(ix + 7.5, iz - 10.5, Math.PI / 2, "v");   // untuk kendaraan ke selatan
+            buildSignal(ix - 7.5, iz + 10.5, -Math.PI / 2, "v");  // untuk kendaraan ke utara
+        }));
+
+        // ---------- Tekstur jendela gedung ----------
+        function makeWindowTexture() {
+            const c = document.createElement("canvas");
+            c.width = 64; c.height = 64;
+            const g = c.getContext("2d");
+            g.fillStyle = "#ffffff"; g.fillRect(0, 0, 64, 64);
+            g.fillStyle = "#3b4a63";
+            g.fillRect(9, 12, 19, 24); g.fillRect(36, 12, 19, 24);
+            g.fillStyle = "#6b7f9e";
+            g.fillRect(9, 12, 19, 5); g.fillRect(36, 12, 19, 5);
+            const t = new THREE.CanvasTexture(c);
+            t.wrapS = t.wrapT = THREE.RepeatWrapping;
+            return t;
+        }
+        const WINDOW_TEX = makeWindowTexture();
+
+        function cityBuilding(cx, cz, w, d, h, color) {
+            const tex = WINDOW_TEX.clone();
+            tex.needsUpdate = true;
+            tex.repeat.set(Math.max(1, Math.round(Math.max(w, d) / 4)), Math.max(1, Math.round(h / 3.5)));
+            const side = new THREE.MeshLambertMaterial({ color, map: tex });
+            const roof = lam(0x6b7280);
+            const m = new THREE.Mesh(boxGeo, [side, side, roof, roof, side, side]);
+            m.scale.set(w, h, d);
+            m.position.set(cx, CURB + h / 2, cz);
+            m.castShadow = true; m.receiveShadow = true;
+            worldGroup.add(m);
+            addBox(worldGroup, w + 0.4, 0.5, d + 0.4, 0x4b5563, cx, CURB + h, cz);
+            addBox(worldGroup, 3, 1.4, 0.15, 0x1f2937, cx, CURB, cz + d / 2 + 0.05, { cast: false });
+            addObstacle(cx, cz, w, d);
+            camBlockers.push(m);
+        }
+
+        function simpleHouse(cx, cz, w, d, wallColor, roofColor, list = obstacles) {
+            addBox(worldGroup, w, 3.4, d, wallColor, cx, CURB, cz);
+            const r = new THREE.Mesh(roofGeo, lam(roofColor));
+            r.scale.set(w + 1, 2.2, (d + 1) / 1.732);
+            r.position.set(cx, CURB + 3.4 + 0.5 * 2.2, cz);
+            r.castShadow = true;
+            worldGroup.add(r);
+            addObstacle(cx, cz, w, d, list);
+        }
+
+        // ---------- Pohon (instanced) ----------
+        const treeList = [];
+        function treeAt(x, z, s = 1) { treeList.push({ x, z, s }); addObstacle(x, z, 0.6 * s, 0.6 * s); }
+        function buildTrees() {
+            const trunkG = new THREE.CylinderGeometry(0.18, 0.26, 1.8, 6);
+            const leafG = new THREE.IcosahedronGeometry(1.4, 0);
+            const trunks = new THREE.InstancedMesh(trunkG, lam(0x7c4a21), treeList.length);
+            const leaves = new THREE.InstancedMesh(leafG, new THREE.MeshLambertMaterial({ color: 0xffffff }), treeList.length);
+            const m4 = new THREE.Matrix4();
+            const greens = [0x3f8f3a, 0x2f7d32, 0x4caf50, 0x5b9e3c, 0x377a2c];
+            const col = new THREE.Color();
+            treeList.forEach((t, i) => {
+                m4.makeScale(t.s, t.s, t.s); m4.setPosition(t.x, CURB + 0.9 * t.s, t.z);
+                trunks.setMatrixAt(i, m4);
+                m4.makeScale(t.s * 1.1, t.s * 1.25, t.s * 1.1); m4.setPosition(t.x, CURB + 2.7 * t.s, t.z);
+                leaves.setMatrixAt(i, m4);
+                col.setHex(greens[i % greens.length]);
+                leaves.setColorAt(i, col);
+            });
+            trunks.castShadow = leaves.castShadow = true;
+            trunks.receiveShadow = leaves.receiveShadow = true;
+            scene.add(trunks); scene.add(leaves);
+        }
+
+        // Gedung pengisi kota di blok luar
+        const BUILD_COLORS = [0xe2d6c2, 0xcbd5e1, 0xf1c27d, 0xa7c7e7, 0xd9a5a0, 0xb5cfa8, 0xe8e3d9, 0xc8b6e2, 0xf5e1a4, 0x9fb7c9];
+        LOTS.forEach((lx, i) => LOTS.forEach((lz, j) => {
+            if (isMissionLot(i, j)) return;
+            const nx = Math.max(1, Math.round((lx[1] - lx[0]) / 24));
+            const nz = Math.max(1, Math.round((lz[1] - lz[0]) / 24));
+            const cw = (lx[1] - lx[0]) / nx, cd = (lz[1] - lz[0]) / nz;
+            const outer = (i === 0 || i === 3 || j === 0 || j === 3);
+            for (let a = 0; a < nx; a++) for (let b = 0; b < nz; b++) {
+                const cx = lx[0] + cw * (a + 0.5), cz = lz[0] + cd * (b + 0.5);
+                if (rng() < 0.16) {
+                    for (let k = 0; k < 4; k++) treeAt(cx + (rng() - 0.5) * cw * 0.6, cz + (rng() - 0.5) * cd * 0.6, 0.8 + rng() * 0.6);
+                } else {
+                    const w = cw - 4 - rng() * 4, d = cd - 4 - rng() * 4;
+                    const h = (outer ? 12 : 8) + rng() * (outer ? 30 : 16);
+                    cityBuilding(cx, cz, w, d, h, BUILD_COLORS[Math.floor(rng() * BUILD_COLORS.length)]);
+                }
+            }
+        }));
+
+        // Pohon peneduh di tepi trotoar
+        ROADS.forEach(r => {
+            for (let t = -142; t <= 142; t += 16) {
+                if (Math.min(...ROADS.map(ix => Math.abs(t - ix))) < 18) continue;
+                [-1, 1].forEach(side => {
+                    treeAt(t, r + side * 8.4, 0.9);
+                    treeAt(r + side * 8.4, t, 0.9);
+                });
+            }
+        });
+
+        // ---------- Slot lokasi misi ----------
+        // sgn = arah dari gedung menuju jalan utama (sumbu z)
+        const MISSION_SLOTS = [
+            { cx: -45, cz: -31, sgn: 1 },   // Barat Laut
+            { cx: 45, cz: -31, sgn: 1 },    // Timur Laut
+            { cx: -45, cz: 31, sgn: -1 },   // Barat Daya
+            { cx: 45, cz: 31, sgn: -1 }     // Tenggara
+        ];
+        function doorOf(s) { return { x: s.cx, z: s.cz + s.sgn * 14 }; }
+
+        // Pemandangan statis di tiap blok misi (halaman, rumah warga, pohon)
+        MISSION_SLOTS.forEach(s => {
+            const W = (lx, lz) => ({ x: s.cx + lx * s.sgn, z: s.cz + lz * s.sgn });
+            const plaza = new THREE.Mesh(new THREE.PlaneGeometry(34, 13), lam(0xd6d3d1));
+            plaza.rotation.x = -Math.PI / 2;
+            const p = W(0, 15.5);
+            plaza.position.set(p.x, CURB + 0.06, p.z);
+            plaza.receiveShadow = true;
+            worldGroup.add(plaza);
+            [[-21, -36], [21, -36]].forEach(([lx, lz], k) => {
+                const q = W(lx, lz);
+                simpleHouse(q.x, q.z, 10, 9, k ? 0xfde68a : 0xbfdbfe, k ? 0xb45309 : 0x9a3412);
+            });
+            [[-30, -12], [-30, 4], [-30, 18], [30, -12], [30, 4], [30, 18], [-8, -44], [8, -44], [0, -26]].forEach(([lx, lz]) => {
+                const q = W(lx, lz);
+                treeAt(q.x, q.z, 0.85 + rng() * 0.4);
+            });
+        });
+        buildTrees();
+
+        // ---------- Label & papan nama ----------
+        function roundRectPath(g, x, y, w, h, r) {
+            g.beginPath();
+            g.moveTo(x + r, y);
+            g.arcTo(x + w, y, x + w, y + h, r);
+            g.arcTo(x + w, y + h, x, y + h, r);
+            g.arcTo(x, y + h, x, y, r);
+            g.arcTo(x, y, x + w, y, r);
+            g.closePath();
+        }
+        function drawLabelCanvas(c, lines, opt) {
+            const g = c.getContext("2d");
+            g.clearRect(0, 0, c.width, c.height);
+            g.fillStyle = opt.bg || "rgba(15,23,42,0.86)";
+            roundRectPath(g, 6, 6, c.width - 12, c.height - 12, opt.radius || 30);
+            g.fill();
+            if (opt.border) { g.lineWidth = 7; g.strokeStyle = opt.border; g.stroke(); }
+            g.textAlign = "center";
+            g.textBaseline = "middle";
+            const n = lines.length;
+            lines.forEach((ln, i) => {
+                g.font = ln.font;
+                g.fillStyle = ln.color;
+                let size = parseInt((ln.font.match(/(\d+)px/) || [0, 40])[1], 10);
+                while (g.measureText(ln.text).width > c.width - 40 && size > 14) {
+                    size -= 2;
+                    g.font = ln.font.replace(/\d+px/, size + "px");
+                }
+                g.fillText(ln.text, c.width / 2, c.height * (i + 1) / (n + 1) + (n === 1 ? 2 : 0));
+            });
+        }
+        function makeLabelSprite(lines, opt, worldWidth) {
+            const c = document.createElement("canvas");
+            c.width = opt.w || 512; c.height = opt.h || 160;
+            drawLabelCanvas(c, lines, opt);
+            const tex = new THREE.CanvasTexture(c);
+            tex.minFilter = THREE.LinearFilter;
+            const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, fog: false, depthWrite: false }));
+            sp.scale.set(worldWidth, worldWidth * c.height / c.width, 1);
+            sp.userData = { canvas: c, tex, opt };
+            return sp;
+        }
+        function updateLabelSprite(sp, lines, opt) {
+            if (opt) sp.userData.opt = opt;
+            drawLabelCanvas(sp.userData.canvas, lines, sp.userData.opt);
+            sp.userData.tex.needsUpdate = true;
+        }
+        function makeSignMesh(text, w, h, bg, fg) {
+            const c = document.createElement("canvas");
+            c.width = 512; c.height = Math.max(64, Math.round(512 * h / w));
+            const g = c.getContext("2d");
+            g.fillStyle = bg; g.fillRect(0, 0, c.width, c.height);
+            g.strokeStyle = fg; g.lineWidth = 6; g.strokeRect(8, 8, c.width - 16, c.height - 16);
+            g.fillStyle = fg; g.textAlign = "center"; g.textBaseline = "middle";
+            let size = Math.round(c.height * 0.55);
+            g.font = `bold ${size}px Fredoka, sans-serif`;
+            while (g.measureText(text).width > c.width - 40 && size > 12) { size -= 2; g.font = `bold ${size}px Fredoka, sans-serif`; }
+            g.fillText(text, c.width / 2, c.height / 2 + 2);
+            const tex = new THREE.CanvasTexture(c);
+            tex.minFilter = THREE.LinearFilter;
+            return new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex }));
+        }
+
+        // ---------- Karakter manusia (pemain & warga) ----------
+        const headGeo = new THREE.SphereGeometry(0.26, 16, 12);
+        const hijabGeo = new THREE.SphereGeometry(0.31, 16, 12);
+        const hairGeo = new THREE.SphereGeometry(0.28, 16, 8, 0, Math.PI * 2, 0, Math.PI * 0.55);
+        const helmetGeo = new THREE.SphereGeometry(0.35, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2);
+        const drapeGeo = new THREE.CylinderGeometry(0.24, 0.46, 0.5, 14);
+        const skirtGeo = new THREE.CylinderGeometry(0.3, 0.44, 0.85, 12);
+
+        function buildHuman(o) {
+            const g = new THREE.Group();
+            const hipY = 0.9;
+            const mk = (w, h, d, color) => {
+                const m = new THREE.Mesh(boxGeo, asMat(color));
+                m.scale.set(w, h, d);
+                m.castShadow = true;
+                return m;
+            };
+            const legPivot = (x) => {
+                const p = new THREE.Group();
+                p.position.set(x, hipY, 0);
+                const leg = mk(0.24, 0.88, 0.26, o.pants);
+                leg.position.y = -0.44;
+                p.add(leg);
+                const shoe = mk(0.26, 0.12, 0.36, 0x1f2937);
+                shoe.position.set(0, -0.86, 0.05);
+                p.add(shoe);
+                g.add(p);
+                return p;
+            };
+            const legL = legPivot(-0.15), legR = legPivot(0.15);
+            if (o.skirt) {
+                const sk = new THREE.Mesh(skirtGeo, asMat(o.pants));
+                sk.position.y = hipY - 0.3;
+                sk.castShadow = true;
+                g.add(sk);
+            }
+            const torso = mk(0.62, 0.78, 0.36, o.shirt);
+            torso.position.y = hipY + 0.39;
+            g.add(torso);
+            if (o.backpack) {
+                const bp = mk(0.5, 0.55, 0.22, o.backpack);
+                bp.position.set(0, hipY + 0.42, -0.29);
+                g.add(bp);
+            }
+            const armPivot = (x) => {
+                const p = new THREE.Group();
+                p.position.set(x, hipY + 0.74, 0);
+                const arm = mk(0.18, 0.66, 0.2, o.sleeve || o.shirt);
+                arm.position.y = -0.33;
+                p.add(arm);
+                const hand = mk(0.16, 0.15, 0.17, o.skin);
+                hand.position.y = -0.72;
+                p.add(hand);
+                g.add(p);
+                return p;
+            };
+            const armL = armPivot(-0.41), armR = armPivot(0.41);
+            const headY = hipY + 1.06;
+            const head = new THREE.Mesh(headGeo, lam(o.skin));
+            head.position.set(0, headY, o.hijab ? 0.06 : 0);
+            head.castShadow = true;
+            g.add(head);
+            const fz = o.hijab ? 0.31 : 0.25;
+            [-0.09, 0.09].forEach(x => {
+                const e = mk(0.06, 0.07, 0.02, 0x0f172a);
+                e.position.set(x, headY + 0.03, fz);
+                g.add(e);
+            });
+            const mouth = mk(0.12, 0.03, 0.02, 0x9a3412);
+            mouth.position.set(0, headY - 0.1, fz - 0.01);
+            g.add(mouth);
+            if (o.hijab) {
+                const hj = new THREE.Mesh(hijabGeo, lam(o.hijab));
+                hj.position.set(0, headY + 0.02, -0.03);
+                hj.castShadow = true;
+                g.add(hj);
+                const dr = new THREE.Mesh(drapeGeo, lam(o.hijab));
+                dr.position.set(0, headY - 0.36, 0);
+                g.add(dr);
+            } else if (o.hair) {
+                const hr = new THREE.Mesh(hairGeo, lam(o.hair));
+                hr.position.set(0, headY + 0.02, -0.02);
+                g.add(hr);
+            }
+            if (o.cap) {
+                const cp = new THREE.Mesh(cylGeo, lam(o.cap));
+                cp.scale.set(0.25, 0.2, 0.25);
+                cp.position.set(0, headY + 0.26, 0);
+                g.add(cp);
+            }
+            const helmet = new THREE.Mesh(helmetGeo, lam(o.helmet || 0xf8fafc));
+            helmet.position.set(0, headY + 0.04, 0);
+            helmet.visible = false;
+            g.add(helmet);
+            g.scale.setScalar(o.scale || 1);
+            return { group: g, legL, legR, armL, armR, helmet, phase: Math.random() * 6 };
+        }
+
+        function animateHuman(h, moveAmt, dt, mode) {
+            if (mode === "bike") {
+                h.phase += dt * 9 * moveAmt;
+                h.legL.rotation.x = -1.15 + Math.sin(h.phase) * 0.45;
+                h.legR.rotation.x = -1.15 - Math.sin(h.phase) * 0.45;
+                h.armL.rotation.x = -1.05;
+                h.armR.rotation.x = -1.05;
+                return;
+            }
+            if (mode === "air") {
+                h.legL.rotation.x = -0.5; h.legR.rotation.x = 0.3;
+                h.armL.rotation.x = -2.4; h.armR.rotation.x = -2.4;
+                return;
+            }
+            if (moveAmt > 0.02) {
+                h.phase += dt * (6 + moveAmt * 5);
+                const sw = Math.sin(h.phase) * 0.75 * Math.min(1, moveAmt);
+                h.legL.rotation.x = sw; h.legR.rotation.x = -sw;
+                h.armL.rotation.x = -sw * 0.9; h.armR.rotation.x = sw * 0.9;
+            } else {
+                h.phase += dt * 2;
+                const k = 1 - Math.min(1, dt * 10);
+                h.legL.rotation.x *= k; h.legR.rotation.x *= k;
+                h.armL.rotation.x = h.armL.rotation.x * k + Math.sin(h.phase) * 0.04;
+                h.armR.rotation.x = h.armR.rotation.x * k - Math.sin(h.phase) * 0.04;
+            }
+        }
+
+        // ---------- Pemain ----------
+        const START_POS = { x: 45, z: 11.5 };
+        const BIKE_START = { x: 51, z: 11.5 };
+        const player = {
+            x: START_POS.x, z: START_POS.z, y: CURB, vy: 0,
+            heading: Math.PI, radius: 0.42,
+            onBike: false, grounded: true, moveAmt: 0,
+            model: null, label: null
+        };
+        let jumpRequested = false;
+
+        function rebuildPlayerModel() {
+            if (player.model) scene.remove(player.model.group);
+            const isBoy = playerProfile.gender === "boy";
+            player.model = buildHuman(isBoy
+                ? { shirt: 0x2563eb, sleeve: 0x2563eb, pants: 0x1e293b, skin: 0xf3c9a0, hair: 0x1e293b, backpack: 0xf59e0b, helmet: 0xfacc15, scale: 0.82 }
+                : { shirt: 0xe11d48, pants: 0xbe123c, skirt: true, skin: 0xf3c9a0, hijab: 0xf8fafc, backpack: 0x7c3aed, helmet: 0xfacc15, scale: 0.82 });
+            player.label = makeLabelSprite([{ text: playerProfile.name || "Siswa", font: "bold 64px 'Plus Jakarta Sans', sans-serif", color: "#fde047" }], { w: 512, h: 120 }, 2.6);
+            player.label.position.y = 3.05;
+            player.model.group.add(player.label);
+            player.model.helmet.visible = player.onBike;
+            scene.add(player.model.group);
+        }
+
+        // ---------- Sepeda ----------
+        function buildBike() {
+            const g = new THREE.Group();
+            const wheelGeo = new THREE.TorusGeometry(0.42, 0.06, 8, 22);
+            const wheels = [];
+            [0.62, -0.62].forEach(z => {
+                const w = new THREE.Mesh(wheelGeo, lam(0x111827));
+                w.rotation.y = Math.PI / 2;
+                w.position.set(0, 0.48, z);
+                w.castShadow = true;
+                const hub = new THREE.Mesh(cylGeo, lam(0x9ca3af));
+                hub.scale.set(0.08, 0.12, 0.08);
+                hub.rotation.z = Math.PI / 2;
+                hub.position.set(0, 0.48, z);
+                g.add(w); g.add(hub);
+                wheels.push(w);
+            });
+            const frame = 0x0ea5e9;
+            const bar = (w, h, d, x, y, z, rx = 0) => { const m = addBox(g, w, h, d, frame, x, y - h / 2, z); m.rotation.x = rx; return m; };
+            bar(0.07, 0.07, 0.95, 0, 0.98, 0.02);
+            bar(0.07, 0.07, 0.9, 0, 0.72, 0.18, 0.55);
+            bar(0.07, 0.55, 0.07, 0, 0.8, -0.24, -0.2);
+            bar(0.05, 0.05, 0.62, 0, 0.5, -0.31);
+            bar(0.06, 0.62, 0.06, 0, 0.8, 0.58, 0.25);
+            addBox(g, 0.22, 0.07, 0.34, 0x111827, 0, 1.07, -0.3);
+            addBox(g, 0.62, 0.05, 0.05, 0x374151, 0, 1.12, 0.5);
+            addBox(g, 0.36, 0.22, 0.28, 0xfef3c7, 0, 0.92, 0.82);
+            scene.add(g);
+            return { group: g, wheels };
+        }
+        const bike = { x: BIKE_START.x, z: BIKE_START.z, y: CURB, heading: Math.PI, speed: 0, ...buildBike() };
+
+        // ---------- Kendaraan NPC ----------
+        const wheelCyl = new THREE.CylinderGeometry(1, 1, 1, 12);
+        function vehWheel(g, x, z, r, w) {
+            const m = new THREE.Mesh(wheelCyl, lam(0x111827));
+            m.rotation.x = Math.PI / 2;
+            m.scale.set(r, w, r);
+            m.position.set(x, r, z);
+            g.add(m);
+        }
+        const CAR_COLORS = [0xef4444, 0xf8fafc, 0x1e293b, 0x3b82f6, 0x10b981, 0xf59e0b, 0x94a3b8, 0x8b5cf6, 0xdc2626];
+        function makeVehicleMesh(type) {
+            const g = new THREE.Group();
+            const color = CAR_COLORS[Math.floor(Math.random() * CAR_COLORS.length)];
+            let len = 4.2, width = 1.9;
+            if (type === "car") {
+                addBox(g, 4.2, 0.85, 1.9, color, 0, 0.3, 0);
+                addBox(g, 2.3, 0.72, 1.7, 0x1e293b, -0.2, 1.15, 0);
+                addBox(g, 2.2, 0.08, 1.72, color, -0.2, 1.87, 0);
+                [-0.6, 0.6].forEach(z => addBox(g, 0.05, 0.2, 0.4, basic(0xfffbe6), 2.11, 0.75, z, { cast: false }));
+                [-1.35, 1.35].forEach(x => [-0.95, 0.95].forEach(z => vehWheel(g, x, z, 0.35, 0.25)));
+            } else if (type === "angkot") {
+                len = 4.6; width = 1.8;
+                addBox(g, 4.6, 1.75, 1.8, 0x0ea5e9, 0, 0.3, 0);
+                addBox(g, 3.4, 0.6, 1.82, 0x1e293b, -0.4, 1.25, 0);
+                addBox(g, 0.05, 0.7, 1.5, 0x1e293b, 2.31, 1.2, 0, { cast: false });
+                addBox(g, 4.62, 0.15, 1.82, 0xfacc15, 0, 0.95, 0);
+                [-1.5, 1.5].forEach(x => [-0.9, 0.9].forEach(z => vehWheel(g, x, z, 0.35, 0.25)));
+            } else if (type === "bus") {
+                len = 10; width = 2.5;
+                addBox(g, 10, 2.6, 2.5, [0xf59e0b, 0x16a34a, 0x2563eb][Math.floor(Math.random() * 3)], 0, 0.45, 0);
+                addBox(g, 9.4, 0.9, 2.56, 0x1e293b, -0.2, 1.75, 0);
+                addBox(g, 0.06, 1.3, 2.2, 0x1e293b, 5.01, 1.45, 0, { cast: false });
+                [-3.5, 3.5].forEach(x => [-1.2, 1.2].forEach(z => vehWheel(g, x, z, 0.5, 0.3)));
+            } else if (type === "truck") {
+                len = 8; width = 2.4;
+                addBox(g, 2.2, 2.0, 2.3, color, 2.9, 0.45, 0);
+                addBox(g, 0.06, 0.9, 2.0, 0x1e293b, 4.01, 1.4, 0, { cast: false });
+                addBox(g, 5.6, 2.6, 2.4, 0xe5e7eb, -1.0, 0.55, 0);
+                [3, -0.6, -2.8].forEach(x => [-1.1, 1.1].forEach(z => vehWheel(g, x, z, 0.48, 0.3)));
+            } else {
+                len = 2.0; width = 0.8;
+                addBox(g, 1.6, 0.42, 0.4, color, 0, 0.42, 0);
+                vehWheel(g, 0.66, 0, 0.32, 0.12);
+                vehWheel(g, -0.66, 0, 0.32, 0.12);
+                addBox(g, 0.42, 0.62, 0.46, [0x334155, 0x7c2d12, 0x065f46][Math.floor(Math.random() * 3)], -0.15, 0.85, 0);
+                const hm = new THREE.Mesh(sphGeo, lam([0xfacc15, 0xef4444, 0xf8fafc][Math.floor(Math.random() * 3)]));
+                hm.scale.setScalar(0.22);
+                hm.position.set(-0.1, 1.72, 0);
+                hm.castShadow = true;
+                g.add(hm);
+                addBox(g, 0.5, 0.05, 0.05, 0x111827, 0.55, 1.05, 0);
+            }
+            scene.add(g);
+            return { group: g, len, width };
+        }
+
+        const vehicles = [];
+        function spawnVehicles() {
+            const lanes = [];
+            ROADS.forEach(r => {
+                lanes.push({ axis: "h", dir: 1, lane: r - 3, road: r });
+                lanes.push({ axis: "h", dir: -1, lane: r + 3, road: r });
+                lanes.push({ axis: "v", dir: 1, lane: r + 3, road: r });
+                lanes.push({ axis: "v", dir: -1, lane: r - 3, road: r });
+            });
+            const spots = [-130, -48, 42, 128];
+            lanes.forEach(L => {
+                shuffleArray(spots).slice(0, 3).forEach(sp => {
+                    const roll = Math.random();
+                    const type = roll < 0.45 ? "car" : roll < 0.68 ? "motorcycle" : roll < 0.8 ? "angkot" : roll < 0.9 ? "bus" : "truck";
+                    const mesh = makeVehicleMesh(type);
+                    const maxSpeed = type === "bus" || type === "truck" ? 7 : type === "motorcycle" ? 10 : 9 + Math.random() * 1.5;
+                    vehicles.push({ ...L, type, pos: sp + (Math.random() - 0.5) * 8, cur: maxSpeed, max: maxSpeed, len: mesh.len, width: mesh.width, mesh: mesh.group });
+                });
+            });
+            vehicles.forEach(v => {
+                v.mesh.rotation.y = v.axis === "h" ? (v.dir > 0 ? 0 : Math.PI) : (v.dir > 0 ? -Math.PI / 2 : Math.PI / 2);
+            });
+        }
+        spawnVehicles();
+
+        // ---------- Warga pejalan kaki NPC ----------
+        const SHIRTS = [0x34d399, 0xf472b6, 0x60a5fa, 0xfbbf24, 0xa78bfa, 0xf87171, 0x2dd4bf, 0xfb923c, 0xe2e8f0];
+        const PANTS = [0x1e293b, 0x334155, 0x1e3a8a, 0x44403c, 0x166534];
+        const SKINS = [0xf3c9a0, 0xe0ac7e, 0xc68b59, 0xa86f43];
+        const peds = [];
+        (function spawnPeds() {
+            const bounds = [-150, -90, 0, 90, 150];
+            for (let k = 0; k < 24; k++) {
+                const r = ROADS[Math.floor(Math.random() * ROADS.length)];
+                const axis = Math.random() < 0.5 ? "h" : "v";
+                const side = Math.random() < 0.5 ? -1 : 1;
+                const seg = Math.floor(Math.random() * 4);
+                const a0 = bounds[seg] + (seg === 0 ? 4 : 11), a1 = bounds[seg + 1] - (seg === 3 ? 4 : 11);
+                const hijab = Math.random() < 0.4;
+                const h = buildHuman({
+                    shirt: SHIRTS[k % SHIRTS.length], pants: hijab ? PANTS[(k + 2) % PANTS.length] : PANTS[k % PANTS.length],
+                    skin: SKINS[k % SKINS.length], hijab: hijab ? [0xfef3c7, 0x1e3a8a, 0x9d174d, 0x0f766e][k % 4] : null,
+                    hair: 0x1f2937, skirt: hijab, scale: 0.95 + Math.random() * 0.1
+                });
+                scene.add(h.group);
+                peds.push({ h, axis, perp: r + side * 7.2, a0, a1, pos: a0 + Math.random() * (a1 - a0), dir: Math.random() < 0.5 ? 1 : -1, speed: 1.1 + Math.random() * 0.5, x: 0, z: 0 });
+            }
+        })();
+
+        // ---------- Bangunan misi ----------
+        let missionGroup = new THREE.Group();
+        scene.add(missionGroup);
+        let missionVisuals = [];
+        let missionNPCs = [];
+        const policeLightMats = { a: new THREE.MeshBasicMaterial({ color: 0xff2d2d }), b: new THREE.MeshBasicMaterial({ color: 0x2d6bff }) };
+
+        function makeLocalBuilder(slot, parent) {
+            const g = new THREE.Group();
+            g.position.set(slot.cx, CURB, slot.cz);
+            g.rotation.y = slot.sgn > 0 ? 0 : Math.PI;
+            parent.add(g);
+            const sg = slot.sgn;
+            const collide = (lx, lz, w, d) => addObstacle(slot.cx + lx * sg, slot.cz + lz * sg, w, d, missionObstacles);
+            const finish = (m, opt) => {
+                if (opt.cam) missionCamBlockers.push(m);
+                return m;
+            };
+            return {
+                g,
+                box(w, h, d, color, x, y, z, opt = {}) {
+                    const m = addBox(g, w, h, d, color, x, y, z, opt);
+                    if (opt.collide) collide(x, z, opt.cw || w, opt.cd || d);
+                    return finish(m, opt);
+                },
+                cyl(r, h, color, x, y, z, opt = {}) {
+                    const m = new THREE.Mesh(cylGeo, asMat(color));
+                    m.scale.set(r, h, r); m.position.set(x, y + h / 2, z);
+                    m.castShadow = true; m.receiveShadow = true;
+                    g.add(m);
+                    if (opt.collide) collide(x, z, opt.cw || r * 2, opt.cd || r * 2);
+                    return finish(m, opt);
+                },
+                dome(r, color, x, y, z) {
+                    const m = new THREE.Mesh(domeGeo, asMat(color));
+                    m.scale.setScalar(r); m.position.set(x, y, z); m.castShadow = true;
+                    g.add(m); return m;
+                },
+                cone(r, h, color, x, y, z) {
+                    const m = new THREE.Mesh(coneGeo, asMat(color));
+                    m.scale.set(r, h, r); m.position.set(x, y + h / 2, z); m.castShadow = true;
+                    g.add(m); return m;
+                },
+                sphere(r, color, x, y, z) {
+                    const m = new THREE.Mesh(sphGeo, asMat(color));
+                    m.scale.setScalar(r); m.position.set(x, y, z); m.castShadow = true;
+                    g.add(m); return m;
+                },
+                roof(L, H, D, color, x, y, z) {
+                    const m = new THREE.Mesh(roofGeo, asMat(color));
+                    m.scale.set(L, H, D / 1.732); m.position.set(x, y + 0.5 * H, z); m.castShadow = true;
+                    g.add(m); return m;
+                },
+                disc(r, color, x, y, z) {
+                    const m = new THREE.Mesh(new THREE.CircleGeometry(r, 40), asMat(color));
+                    m.rotation.x = -Math.PI / 2; m.position.set(x, y, z); m.receiveShadow = true;
+                    g.add(m); return m;
+                },
+                sign(text, w, h, bg, fg, x, y, z) {
+                    const m = makeSignMesh(text, w, h, bg, fg);
+                    m.position.set(x, y, z); g.add(m); return m;
+                },
+                tree(x, z, s) {
+                    const t = new THREE.Mesh(cylGeo, lam(0x7c4a21));
+                    t.scale.set(0.22 * s, 1.8 * s, 0.22 * s); t.position.set(x, 0.9 * s, z); t.castShadow = true;
+                    const l = new THREE.Mesh(sphGeo, lam(0x3f8f3a));
+                    l.scale.set(1.5 * s, 1.6 * s, 1.5 * s); l.position.set(x, 2.7 * s, z); l.castShadow = true;
+                    g.add(t); g.add(l);
+                    collide(x, z, 0.6 * s, 0.6 * s);
+                },
+                npc(o, x, z) {
+                    const h = buildHuman(o);
+                    h.group.position.set(x, 0, z);
+                    g.add(h.group);
+                    missionNPCs.push(h);
+                    return h;
+                }
+            };
+        }
+
+        function buildMosque(b, m) {
+            b.box(22, 8, 18, 0xf8fafc, 0, 0, 0, { collide: true, cam: true });
+            b.box(22.4, 0.6, 18.4, 0x15803d, 0, 8, 0);
+            b.box(22, 0.5, 4, 0xe2e8f0, 0, 5.5, 11, { cam: true });
+            [-9, -3, 3, 9].forEach(x => b.cyl(0.35, 5.5, 0xf1f5f9, x, 0, 12.5, { collide: true }));
+            b.box(3.2, 4.2, 0.2, 0x14532d, 0, 0, 9.05);
+            [-7.5, -4.5, 4.5, 7.5].forEach(x => b.box(1.6, 2.6, 0.15, 0x0f766e, x, 2.4, 9.05));
+            b.box(10, 1.5, 0.3, 0x14532d, 0, 6.0, 12.6);
+            b.sign(m.locationName, 9.6, 1.3, "#14532d", "#fef9c3", 0, 6.75, 12.77);
+            b.cyl(5.2, 1.6, 0xf1f5f9, 0, 8.6, 0);
+            b.dome(5.4, 0x16a34a, 0, 10.2, 0);
+            b.cyl(0.12, 1.6, 0xfacc15, 0, 15.5, 0);
+            b.sphere(0.4, 0xfacc15, 0, 17.3, 0);
+            b.cyl(1.1, 19, 0xf8fafc, 13.5, 0, -5, { collide: true, cam: true });
+            b.cyl(1.6, 0.5, 0x15803d, 13.5, 15.5, -5);
+            b.cone(1.3, 3.2, 0x16a34a, 13.5, 19, -5);
+            b.npc({ shirt: 0xf8fafc, pants: 0xe5e7eb, skin: 0xe0ac7e, hair: 0x1f2937, cap: 0x111827 }, 5.5, 14.5);
+            return 21;
+        }
+
+        function buildSchool(b, m) {
+            b.box(28, 8, 16, 0xfef3c7, 0, 0, 0, { collide: true, cam: true });
+            b.box(28.1, 0.4, 16.1, 0xf59e0b, 0, 3.9, 0);
+            b.roof(29.5, 3, 17.5, 0xc2410c, 0, 8, 0);
+            [-11.5, -8, -4.5, 4.5, 8, 11.5].forEach(x => [1.4, 5.2].forEach(y => b.box(2.2, 1.7, 0.12, 0x1e3a8a, x, y, 8.03)));
+            b.box(3.4, 3.2, 0.15, 0x7c2d12, 0, 0, 8.03);
+            b.box(7, 0.35, 3.2, 0x0f766e, 0, 3.4, 9.6, { cam: true });
+            [-3.2, 3.2].forEach(x => b.cyl(0.18, 3.4, 0xe5e7eb, x, 0, 11, { collide: true }));
+            b.sign(m.locationName, 6.2, 1.2, "#1e3a8a", "#fde68a", 0, 6.1, 8.1);
+            b.cyl(0.08, 10, 0xe5e7eb, -11, 0, 15.5, { collide: true, cw: 0.4, cd: 0.4 });
+            b.box(2.4, 0.75, 0.05, 0xdc2626, -9.78, 8.75, 15.5);
+            b.box(2.4, 0.75, 0.05, 0xffffff, -9.78, 8.0, 15.5);
+            b.npc({ shirt: 0x0e7490, pants: 0x1f2937, skin: 0xf3c9a0, hijab: 0x0f766e, skirt: true }, 5.5, 13.5);
+            return 15;
+        }
+
+        function buildPark(b, m) {
+            b.disc(12.5, 0xd6d3d1, 0, 0.09, -2);
+            b.cyl(5, 0.8, 0x9ca3af, 0, 0, -2, { collide: true, cw: 9, cd: 9 });
+            b.cyl(4.5, 0.06, 0x38bdf8, 0, 0.76, -2);
+            b.cyl(0.5, 2.6, 0xe5e7eb, 0, 0, -2);
+            b.cyl(1.5, 0.3, 0x9ca3af, 0, 2.6, -2);
+            b.sphere(0.6, 0x7dd3fc, 0, 3.1, -2);
+            [Math.PI / 4, 3 * Math.PI / 4, 5 * Math.PI / 4, 7 * Math.PI / 4].forEach(a => {
+                const x = 9 * Math.sin(a), z = -2 + 9 * Math.cos(a);
+                b.box(2.6, 0.18, 0.8, 0x92400e, x, 0.45, z, { rotY: a, collide: true, cw: 2, cd: 2 });
+                b.box(2.6, 0.6, 0.12, 0x92400e, x - 0.35 * Math.sin(a), 0.6, z - 0.35 * Math.cos(a), { rotY: a });
+            });
+            for (let k = 0; k < 12; k++) {
+                const a = (k + 0.5) / 12 * Math.PI * 2;
+                if (Math.cos(a) > 0.8) continue;
+                b.tree(15.5 * Math.sin(a), -2 + 15.5 * Math.cos(a), 0.9 + (k % 3) * 0.15);
+            }
+            [-8, 8].forEach(x => {
+                b.box(4, 0.35, 1.6, 0x65a30d, x, 0, 10);
+                [0xf472b6, 0xfacc15, 0xf87171, 0xa78bfa].forEach((c, k) => b.sphere(0.32, c, x - 1.4 + k * 0.95, 0.55, 10));
+            });
+            [-4.6, 4.6].forEach(x => b.box(0.9, 5.2, 0.9, 0x78350f, x, 0, 12, { collide: true }));
+            b.box(10.6, 1.4, 0.8, 0x92400e, 0, 5.2, 12, { cam: true });
+            b.sign(m.locationName, 9.8, 1.15, "#78350f", "#fef3c7", 0, 5.9, 12.42);
+            b.npc({ shirt: 0xf97316, pants: 0x1e3a8a, skin: 0xc68b59, hair: 0x1f2937, cap: 0xf97316 }, 6.5, 14.5);
+            return 10;
+        }
+
+        function buildPolice(b, m) {
+            b.box(20, 6, 14, 0xf1f5f9, 0, 0, 2, { collide: true, cam: true });
+            b.box(20.2, 1.1, 14.2, 0x1d4ed8, 0, 4.3, 2);
+            b.box(21, 0.5, 15, 0x334155, 0, 6, 2);
+            b.box(1.2, 0.4, 0.7, policeLightMats.a, -0.7, 6.5, 2);
+            b.box(1.2, 0.4, 0.7, policeLightMats.b, 0.7, 6.5, 2);
+            b.box(3, 3.2, 0.12, 0x7dd3fc, 0, 0, 9.03);
+            [-7, -4, 4, 7].forEach(x => b.box(2.2, 1.6, 0.12, 0x93c5fd, x, 1.5, 9.03));
+            b.box(8, 0.3, 2.6, 0x1e3a8a, 0, 3.6, 10.3, { cam: true });
+            [-3.6, 3.6].forEach(x => b.cyl(0.15, 3.6, 0xe5e7eb, x, 0, 11.4, { collide: true }));
+            b.sign(m.locationName, 8, 1.0, "#1e3a8a", "#ffffff", 0, 4.85, 9.12);
+            [-9, -7.5, 7.5, 9].forEach(x => {
+                b.cone(0.3, 0.8, 0xf97316, x, 0, 13);
+                b.box(0.62, 0.06, 0.62, 0xf97316, x, 0, 13, { cast: false });
+            });
+            b.npc({ shirt: 0x8b6b3d, pants: 0x3f2d1a, skin: 0xe0ac7e, hair: 0x1f2937, cap: 0x1f2937 }, -5.5, 13.5);
+            return 13;
+        }
+
+        function buildGeneric(b, m) {
+            b.box(20, 8, 14, 0x818cf8, 0, 0, 2, { collide: true, cam: true });
+            b.box(20.4, 0.5, 14.4, 0x3730a3, 0, 8, 2);
+            b.box(3, 3.2, 0.12, 0x1e1b4b, 0, 0, 9.03);
+            b.sign(m.locationName, 9, 1.2, "#312e81", "#e0e7ff", 0, 5, 9.1);
+            return 15;
+        }
+
+        function styleFor(m) {
+            const t = ((m.id || "") + " " + (m.normType || "")).toLowerCase();
+            if (t.includes("agama")) return buildMosque;
+            if (t.includes("susila")) return buildSchool;
+            if (t.includes("sopan")) return buildPark;
+            if (t.includes("hukum")) return buildPolice;
+            return buildGeneric;
+        }
+
+        const ringGeo = new THREE.RingGeometry(1.5, 2.0, 40);
+        const discGeo = new THREE.CircleGeometry(1.5, 40);
+        const beaconGeo = new THREE.CylinderGeometry(1.3, 1.3, 70, 20, 1, true);
+        const arrowGeo = new THREE.ConeGeometry(0.55, 1.2, 4);
+
+        function buildMissionStructures() {
+            scene.remove(missionGroup);
+            missionGroup = new THREE.Group();
+            scene.add(missionGroup);
+            missionObstacles = [];
+            missionCamBlockers = [];
+            missionVisuals = [];
+            missionNPCs = [];
+
+            missions.forEach(m => {
+                const slot = MISSION_SLOTS[m.slotIndex];
+                const b = makeLocalBuilder(slot, missionGroup);
+                const labelY = styleFor(m)(b, m);
+                const door = doorOf(slot);
+
+                const ringMat = new THREE.MeshBasicMaterial({ color: 0xfacc15, side: THREE.DoubleSide, transparent: true, opacity: 0.95 });
+                const ring = new THREE.Mesh(ringGeo, ringMat);
+                ring.rotation.x = -Math.PI / 2;
+                ring.position.set(door.x, CURB + 0.12, door.z);
+                const disc = new THREE.Mesh(discGeo, new THREE.MeshBasicMaterial({ color: 0xfacc15, transparent: true, opacity: 0.28, depthWrite: false }));
+                disc.rotation.x = -Math.PI / 2;
+                disc.position.set(door.x, CURB + 0.11, door.z);
+                const beacon = new THREE.Mesh(beaconGeo, new THREE.MeshBasicMaterial({ color: 0xfde047, transparent: true, opacity: 0.22, depthWrite: false, side: THREE.DoubleSide, fog: false }));
+                beacon.position.set(door.x, 35, door.z);
+                const arrow = new THREE.Mesh(arrowGeo, basic(0xfacc15));
+                arrow.rotation.x = Math.PI;
+                arrow.position.set(door.x, CURB + 3.2, door.z);
+                const label = makeLabelSprite([{ text: m.locationName, font: "bold 46px Fredoka, sans-serif", color: "#fff" }], { w: 640, h: 170 }, 11);
+                const lp = { x: slot.cx, z: slot.cz + slot.sgn * 6 };
+                label.position.set(lp.x, CURB + labelY + 2.5, lp.z);
+                [ring, disc, beacon, arrow, label].forEach(o => missionGroup.add(o));
+                missionVisuals[m.slotIndex] = { ring, disc, beacon, arrow, label };
+            });
+        }
+
+        function updateMissionVisuals() {
+            missions.forEach(m => {
+                const v = missionVisuals[m.slotIndex];
+                if (!v) return;
+                const isDone = missionResults[m.id]?.passed;
+                const isActive = m.order === currentUnlockedOrder;
+                const color = isDone ? 0x34d399 : isActive ? 0xfacc15 : 0x94a3b8;
+                v.ring.material.color.setHex(color);
+                v.disc.material.color.setHex(color);
+                v.disc.visible = isActive;
+                v.beacon.visible = isActive;
+                v.arrow.visible = isActive;
+                const status = isDone ? { text: "✅ MISI TUNTAS", color: "#6ee7b7" }
+                    : isActive ? { text: `⭐ TAHAP ${m.order}: ${m.normType.toUpperCase()}`, color: "#fde047" }
+                    : { text: `🔒 TAHAP ${m.order} (TERKUNCI)`, color: "#cbd5e1" };
+                updateLabelSprite(v.label, [
+                    { text: `${m.icon} ${m.locationName}`, font: "bold 52px Fredoka, sans-serif", color: "#ffffff" },
+                    { text: status.text, font: "bold 34px 'Plus Jakarta Sans', sans-serif", color: status.color }
+                ], { w: 640, h: 170, border: isDone ? "#34d399" : isActive ? "#facc15" : "#64748b" });
+            });
+        }
+
+        function prepareMissions() {
+            const built = buildRandomizedMissions(currentSourceData);
+            const sorted = [...built].sort((a, b) => (a.order || 0) - (b.order || 0));
+            sorted.forEach((m, i) => { m.slotIndex = i; });
+            missions = sorted.filter(m => m.slotIndex < MISSION_SLOTS.length).map(m => ({ ...m, door: doorOf(MISSION_SLOTS[m.slotIndex]) }));
+        }
+
+        // ---------- Lampu lalu lintas: siklus fase ----------
+        const trafficSignal = {
+            phase: "h_green", // h_green -> h_yellow -> v_green -> v_yellow
+            timer: 0,
+            durations: { h_green: 11, h_yellow: 2.6, v_green: 11, v_yellow: 2.6 }
+        };
+        function getHorizontalLightColor() {
+            if (trafficSignal.phase === "h_green") return "green";
+            if (trafficSignal.phase === "h_yellow") return "yellow";
+            return "red";
+        }
+        function getVerticalLightColor() {
+            if (trafficSignal.phase === "v_green") return "green";
+            if (trafficSignal.phase === "v_yellow") return "yellow";
+            return "red";
+        }
+        function lightFor(axis) { return axis === "h" ? getHorizontalLightColor() : getVerticalLightColor(); }
+
+        function applySignalVisuals() {
+            const hc = getHorizontalLightColor(), vc = getVerticalLightColor();
+            ["red", "yellow", "green"].forEach(c => {
+                LIGHT_MATS.h[c].color.setHex(hc === c ? LIGHT_ON[c] : LIGHT_OFF[c]);
+                LIGHT_MATS.v[c].color.setHex(vc === c ? LIGHT_ON[c] : LIGHT_OFF[c]);
+            });
+            renderTrafficWidget();
+        }
+
+        function dotHtml(active) {
+            const cols = { red: ["#ef4444", "#450a0a"], yellow: ["#facc15", "#422006"], green: ["#22c55e", "#052e16"] };
+            return ["red", "yellow", "green"].map(c => `<span class="light-dot" style="background:${active === c ? cols[c][0] : cols[c][1]};${active === c ? "box-shadow:0 0 8px " + cols[c][0] : ""}"></span>`).join("");
+        }
+        function renderTrafficWidget() {
+            const hc = getHorizontalLightColor(), vc = getVerticalLightColor();
+            const safeAxis = hc === "red" ? "↔ Timur–Barat" : "↕ Utara–Selatan";
+            document.getElementById("trafficWidget").innerHTML = `
+                <p class="font-bold text-amber-300 text-[10px] uppercase tracking-wider">🚦 Lampu Kendaraan</p>
+                <div class="flex items-center justify-between gap-2"><span>↔ Jl. Timur–Barat</span><span class="flex gap-1">${dotHtml(hc)}</span></div>
+                <div class="flex items-center justify-between gap-2"><span>↕ Jl. Utara–Selatan</span><span class="flex gap-1">${dotHtml(vc)}</span></div>
+                <p class="text-emerald-300 font-semibold leading-snug">🚶 Boleh menyeberangi jalan ${safeAxis} lewat zebra cross</p>`;
+        }
+
+        // ==================== 7. INPUT: KEYBOARD, MOUSE, SENTUH ====================
+        const keys = {};
+        const touchJoy = { x: 0, y: 0 };
+        const cam = { yaw: 0, pitch: 0.38, dist: 8.5, curDist: 8.5, lastDrag: 0 };
+
+        function clearInputs() {
+            Object.keys(keys).forEach(k => keys[k] = false);
+            touchJoy.x = touchJoy.y = 0;
+            const knob = document.getElementById("joyKnob");
+            if (knob) knob.style.transform = "";
+        }
+        function setModalOpen(open) {
+            isModalOpen = open;
+            if (open) clearInputs();
+        }
+
+        window.addEventListener("keydown", (e) => {
+            const tag = (e.target && e.target.tagName) || "";
+            if (tag === "INPUT" || tag === "TEXTAREA") return;
+            const k = e.key.toLowerCase();
+            if (isGameStarted && !isModalOpen && ["arrowup", "arrowdown", "arrowleft", "arrowright", " "].includes(k)) e.preventDefault();
+            keys[k] = true;
+            if (!isGameStarted || isModalOpen || e.repeat) return;
+            if (k === " ") {
+                if (!player.onBike && getNearbyActiveMission()) triggerActiveMissionModal();
+                else jumpRequested = true;
+            } else if (k === "e" || k === "enter") {
+                doActionKey();
+            } else if (k === "f") {
+                toggleBike();
+            } else if (k === "m") {
+                toggleMissionPanel();
+            } else if (k === "c") {
+                cam.yaw = (player.onBike ? bike.heading : player.heading) + Math.PI;
+                cam.pitch = 0.38;
+            }
+        });
+        window.addEventListener("keyup", (e) => { keys[e.key.toLowerCase()] = false; });
+        window.addEventListener("blur", clearInputs);
+
+        function doActionKey() {
+            const nearM = getNearbyActiveMission();
+            if (nearM) {
+                if (player.onBike) showToast("🚲", "Turun dari Sepeda Dulu", "Parkirkan sepedamu dengan rapi (tekan F) sebelum masuk lokasi misi.");
+                else triggerActiveMissionModal();
+            } else if (!player.onBike && Math.hypot(player.x - bike.x, player.z - bike.z) < 2.6) {
+                toggleBike();
+            }
+        }
+
+        // Seret untuk memutar kamera
+        let drag = null;
+        canvas.addEventListener("pointerdown", (e) => {
+            drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
+            try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+        });
+        canvas.addEventListener("pointermove", (e) => {
+            if (!drag || e.pointerId !== drag.id) return;
+            const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+            drag.x = e.clientX; drag.y = e.clientY;
+            const sens = e.pointerType === "touch" ? 0.008 : 0.006;
+            cam.yaw -= dx * sens;
+            cam.pitch = Math.max(0.06, Math.min(1.25, cam.pitch + dy * 0.004));
+            cam.lastDrag = performance.now();
+        });
+        const endDrag = (e) => { if (drag && e.pointerId === drag.id) drag = null; };
+        canvas.addEventListener("pointerup", endDrag);
+        canvas.addEventListener("pointercancel", endDrag);
+        canvas.addEventListener("wheel", (e) => {
+            e.preventDefault();
+            cam.dist = Math.max(3.5, Math.min(22, cam.dist + e.deltaY * 0.01));
+        }, { passive: false });
+
+        // Joystick virtual
+        (function setupTouch() {
+            if ("ontouchstart" in window || navigator.maxTouchPoints > 0) document.body.classList.add("touch");
+            const base = document.getElementById("joyBase"), knob = document.getElementById("joyKnob");
+            let joyId = null, center = { x: 0, y: 0 };
+            const move = (e) => {
+                let dx = e.clientX - center.x, dy = e.clientY - center.y;
+                const max = 48, len = Math.hypot(dx, dy);
+                if (len > max) { dx *= max / len; dy *= max / len; }
+                knob.style.transform = `translate(${dx}px, ${dy}px)`;
+                touchJoy.x = dx / max;
+                touchJoy.y = -dy / max;
+            };
+            base.addEventListener("pointerdown", (e) => {
+                e.preventDefault(); e.stopPropagation();
+                joyId = e.pointerId;
+                try { base.setPointerCapture(e.pointerId); } catch (err) {}
+                const r = base.getBoundingClientRect();
+                center = { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+                move(e);
+            });
+            base.addEventListener("pointermove", (e) => { if (e.pointerId === joyId) move(e); });
+            const end = (e) => {
+                if (e.pointerId !== joyId) return;
+                joyId = null; touchJoy.x = touchJoy.y = 0; knob.style.transform = "";
+            };
+            base.addEventListener("pointerup", end);
+            base.addEventListener("pointercancel", end);
+            const tap = (id, fn) => document.getElementById(id).addEventListener("pointerdown", (e) => {
+                e.preventDefault(); e.stopPropagation();
+                if (isGameStarted && !isModalOpen) fn();
+            });
+            tap("btnTouchAction", () => {
+                if (getNearbyActiveMission() || Math.hypot(player.x - bike.x, player.z - bike.z) < 2.6) doActionKey();
+                else jumpRequested = true;
+            });
+            tap("btnTouchJump", () => { jumpRequested = true; });
+            tap("btnTouchBike", toggleBike);
+        })();
+
+        function readInput() {
+            let fwd = touchJoy.y, right = touchJoy.x;
+            if (keys["w"] || keys["arrowup"]) fwd += 1;
+            if (keys["s"] || keys["arrowdown"]) fwd -= 1;
+            if (keys["d"] || keys["arrowright"]) right += 1;
+            if (keys["a"] || keys["arrowleft"]) right -= 1;
+            const len = Math.hypot(fwd, right);
+            if (len > 1) { fwd /= len; right /= len; }
+            return { fwd, right, mag: Math.min(1, len) };
+        }
+
+        // ==================== 8. FISIKA PEMAIN, SEPEDA & TABRAKAN ====================
+        function groundY(x, z) {
+            for (const r of ROADS) {
+                if (Math.abs(z - r) < ROAD_HALF || Math.abs(x - r) < ROAD_HALF) return 0;
+            }
+            return CURB;
+        }
+
+        function vehicleBox(v) {
+            const hl = v.len / 2, hw = v.width / 2;
+            return v.axis === "h"
+                ? { minX: v.pos - hl, maxX: v.pos + hl, minZ: v.lane - hw, maxZ: v.lane + hw }
+                : { minX: v.lane - hw, maxX: v.lane + hw, minZ: v.pos - hl, maxZ: v.pos + hl };
+        }
+        function hitBox(b, x, z, r) {
+            return x + r > b.minX && x - r < b.maxX && z + r > b.minZ && z - r < b.maxZ;
+        }
+        function blocked(x, z, r, fromX, fromZ) {
+            const lim = WORLD_HALF - 1.5 - r;
+            if (Math.abs(x) > lim || Math.abs(z) > lim) return true;
+            for (const b of obstacles) if (hitBox(b, x, z, r)) return true;
+            for (const b of missionObstacles) if (hitBox(b, x, z, r)) return true;
+            for (const v of vehicles) {
+                const b = vehicleBox(v);
+                if (hitBox(b, x, z, r) && !hitBox(b, fromX, fromZ, r)) return true;
+            }
+            return false;
+        }
+        function tryMove(obj, dx, dz, r) {
+            let hit = false;
+            const nx = obj.x + dx;
+            if (!blocked(nx, obj.z, r, obj.x, obj.z)) obj.x = nx; else hit = true;
+            const nz = obj.z + dz;
+            if (!blocked(obj.x, nz, r, obj.x, obj.z)) obj.z = nz; else hit = true;
+            return hit;
+        }
+        function lerpAngle(a, b, t) {
+            let d = ((b - a + Math.PI) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2) - Math.PI;
+            return a + d * t;
+        }
+
+        let helmetToastShown = false;
+        function toggleBike() {
+            if (!isGameStarted || isModalOpen) return;
+            if (player.onBike) {
+                if (Math.abs(bike.speed) > 1.5) {
+                    showToast("✋", "Pelan-pelan!", "Hentikan sepeda terlebih dahulu (tahan S / mundurkan joystick) sebelum turun.");
+                    return;
+                }
+                const side = { x: Math.cos(bike.heading), z: -Math.sin(bike.heading) };
+                const candidates = [[-1.2, 0], [1.2, 0], [0, -1.6], [0, 1.6]];
+                for (const [s, f] of candidates) {
+                    const px = bike.x + side.x * s + Math.sin(bike.heading) * f;
+                    const pz = bike.z + side.z * s + Math.cos(bike.heading) * f;
+                    if (!blocked(px, pz, player.radius, px, pz)) {
+                        player.x = px; player.z = pz;
+                        break;
+                    }
+                }
+                player.onBike = false;
+                bike.speed = 0;
+                player.model.helmet.visible = false;
+                player.heading = bike.heading;
+                playSfx("click");
+            } else {
+                const d = Math.hypot(player.x - bike.x, player.z - bike.z);
+                if (d < 2.6) {
+                    player.onBike = true;
+                    bike.speed = 0;
+                    player.model.helmet.visible = true;
+                    playSfx("bell");
+                    cam.yaw = bike.heading + Math.PI;
+                    if (!helmetToastShown) {
+                        helmetToastShown = true;
+                        showToast("⛑️", "Helm SNI Terpasang!", "W/S: kayuh & rem • A/D: belok. Berjalanlah di lajur KIRI dan berhenti di belakang garis putih saat lampu merah.");
+                    }
+                } else {
+                    showToast("🚲", "Sepeda Terlalu Jauh", `Sepedamu ${Math.round(d)} m dari sini (ikon 🚲 di peta mini). Dekati lalu tekan F.`);
+                }
+            }
+        }
+
+        function updateWalk(dt, inp) {
+            const yaw = cam.yaw;
+            const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
+            const rx = Math.cos(yaw), rz = -Math.sin(yaw);
+            let dx = fx * inp.fwd + rx * inp.right;
+            let dz = fz * inp.fwd + rz * inp.right;
+            const len = Math.hypot(dx, dz);
+            const running = keys["shift"] || (inp.mag > 0.97 && document.body.classList.contains("touch"));
+            const speed = running ? 7 : 4.2;
+            if (len > 0.05) {
+                dx /= len; dz /= len;
+                const s = speed * inp.mag;
+                player.heading = lerpAngle(player.heading, Math.atan2(dx, dz), 1 - Math.exp(-14 * dt));
+                tryMove(player, dx * s * dt, dz * s * dt, player.radius);
+                player.moveAmt = inp.mag * (running ? 1.4 : 1);
+            } else {
+                player.moveAmt = 0;
+            }
+            const g = groundY(player.x, player.z);
+            if (jumpRequested && player.grounded) { player.vy = 5.6; player.grounded = false; }
+            jumpRequested = false;
+            if (!player.grounded) {
+                player.vy -= 16 * dt;
+                player.y += player.vy * dt;
+                if (player.y <= g) { player.y = g; player.vy = 0; player.grounded = true; }
+            } else {
+                player.y = g;
+            }
+        }
+
+        const bikeState = { insideKey: null, wrongWay: 0, lastWrongToast: 0, lastPedHit: 0 };
+        function updateBike(dt, inp) {
+            const thr = inp.fwd;
+            if (thr > 0.05) bike.speed += 6 * thr * dt;
+            else if (thr < -0.05) bike.speed += (bike.speed > 0.2 ? -14 : -3) * (-thr) * dt;
+            else bike.speed *= Math.max(0, 1 - 1.1 * dt);
+            if (Math.abs(bike.speed) < 0.03 && Math.abs(thr) < 0.05) bike.speed = 0;
+            bike.speed = Math.max(-2.5, Math.min(9, bike.speed));
+            const turn = 2.0 * Math.min(1, Math.abs(bike.speed) / 2.5) * (bike.speed >= 0 ? 1 : -1);
+            bike.heading -= inp.right * turn * dt;
+            const dx = Math.sin(bike.heading) * bike.speed * dt;
+            const dz = Math.cos(bike.heading) * bike.speed * dt;
+            if (tryMove(bike, dx, dz, 0.55)) bike.speed *= 0.4;
+            bike.y = groundY(bike.x, bike.z);
+            player.x = bike.x; player.z = bike.z; player.y = bike.y + 0.36;
+            player.heading = bike.heading;
+            player.moveAmt = Math.min(1, Math.abs(bike.speed) / 4);
+            player.grounded = true;
+            jumpRequested = false;
+            checkBikeCompliance(dt);
+        }
+
+        function updatePlayer(dt) {
+            if (!player.model) return;
+            if (isGameStarted && !isModalOpen) {
+                const inp = readInput();
+                if (player.onBike) updateBike(dt, inp); else updateWalk(dt, inp);
+            } else {
+                player.moveAmt = 0;
+                if (player.onBike) bike.speed *= Math.max(0, 1 - 4 * dt);
+            }
+            const gm = player.model.group;
+            gm.position.set(player.x, player.y, player.z);
+            gm.rotation.y = player.heading;
+            animateHuman(player.model, player.moveAmt, dt, player.onBike ? "bike" : (player.grounded ? "walk" : "air"));
+
+            bike.group.position.set(bike.x, bike.y, bike.z);
+            bike.group.rotation.y = bike.heading;
+            bike.wheels.forEach(w => { w.rotation.z -= bike.speed * dt / 0.42; });
+        }
+
+        // ==================== 9. KEPATUHAN NORMA LALU LINTAS ====================
+        function registerViolation(msg, title = "Pelanggaran Norma Hukum!") {
+            const now = Date.now();
+            if (now - lastViolationTime < 4500) return;
+            lastViolationTime = now;
+            trafficViolations++;
+            playerScore = Math.max(0, playerScore - 5);
+            updateHUD();
+            playSfx("wrong");
+            showToast("🚨", title, msg);
+        }
+
+        function pedestrianStatus(x, z) {
+            const onX = ROADS.some(r => Math.abs(z - r) < ROAD_HALF);   // di atas jalan sejajar X
+            const onZ = ROADS.some(r => Math.abs(x - r) < ROAD_HALF);   // di atas jalan sejajar Z
+            if (onX && onZ) return { type: "jay" };
+            const inZebraBand = (v) => ROADS.some(c => { const d = Math.abs(v - c); return d >= 6.2 && d <= 10.8; });
+            if (onX) return inZebraBand(x) ? { type: "zebra", axis: "h" } : { type: "jay" };
+            if (onZ) return inZebraBand(z) ? { type: "zebra", axis: "v" } : { type: "jay" };
+            return { type: "none" };
+        }
+
+        let crossState = null;
+        let praisedCrossing = false;
+        function checkTrafficNormCompliance() {
+            if (player.onBike || !player.grounded) return;
+            const st = pedestrianStatus(player.x, player.z);
+            if (st.type === "zebra") {
+                if (crossState !== st.axis) {
+                    crossState = st.axis;
+                    if (lightFor(st.axis) !== "red") {
+                        registerViolation("Kendaraan masih melaju (lampu hijau/kuning)! Tunggu hingga lampu kendaraan merah dan semua kendaraan berhenti, baru menyeberang (-5 Poin).");
+                    } else if (!praisedCrossing) {
+                        praisedCrossing = true;
+                        playSfx("correct");
+                        showToast("👍", "Menyeberang dengan Tertib!", "Hebat! Kamu memakai zebra cross saat lampu kendaraan merah. Itulah contoh taat Norma Hukum.");
+                    }
+                }
+            } else {
+                crossState = null;
+                if (st.type === "jay") {
+                    registerViolation("Kamu menyeberang di luar garis Zebra Cross! Gunakan Zebra Cross saat lampu kendaraan merah (-5 Poin).");
+                }
+            }
+        }
+
+        function checkBikeCompliance(dt) {
+            // Menerobos lampu merah
+            let key = null;
+            for (const ix of ROADS) for (const iz of ROADS) {
+                if (Math.abs(bike.x - ix) < ROAD_HALF && Math.abs(bike.z - iz) < ROAD_HALF) key = ix + "," + iz;
+            }
+            if (key && key !== bikeState.insideKey && Math.abs(bike.speed) > 0.8) {
+                const axis = Math.abs(Math.sin(bike.heading)) > Math.abs(Math.cos(bike.heading)) ? "h" : "v";
+                if (lightFor(axis) === "red") {
+                    registerViolation("Kamu menerobos lampu merah dengan sepeda! Pesepeda wajib berhenti di belakang garis putih saat lampu merah (-5 Poin).");
+                }
+            }
+            bikeState.insideKey = key;
+
+            // Lajur kiri (pengingat tanpa pengurangan skor)
+            let wrong = false;
+            if (Math.abs(bike.speed) > 1.5 && !key) {
+                const sx = Math.sin(bike.heading), cz = Math.cos(bike.heading);
+                for (const r of ROADS) {
+                    if (Math.abs(bike.z - r) < ROAD_HALF) {
+                        if ((sx > 0.7 && bike.z > r) || (sx < -0.7 && bike.z < r)) wrong = true;
+                    }
+                    if (Math.abs(bike.x - r) < ROAD_HALF) {
+                        if ((cz > 0.7 && bike.x < r) || (cz < -0.7 && bike.x > r)) wrong = true;
+                    }
+                }
+            }
+            bikeState.wrongWay = wrong ? bikeState.wrongWay + dt : 0;
+            if (bikeState.wrongWay > 2.5 && Date.now() - bikeState.lastWrongToast > 14000) {
+                bikeState.lastWrongToast = Date.now();
+                showToast("⬅️", "Ingat: Lajur Kiri!", "Di Indonesia, kendaraan dan sepeda berjalan di lajur KIRI jalan. Pindahlah ke sisi kiri agar aman.");
+            }
+
+            // Hampir menabrak pejalan kaki
+            if (Math.abs(bike.speed) > 2.5) {
+                for (const p of peds) {
+                    if (Math.hypot(p.x - bike.x, p.z - bike.z) < 1.0) {
+                        bike.speed = 0;
+                        registerViolation("Kamu hampir menabrak pejalan kaki! Trotoar adalah hak pejalan kaki. Kurangi kecepatan dan beri jalan (-5 Poin).", "Membahayakan Pejalan Kaki!");
+                        break;
+                    }
+                }
+            }
+        }
+
+        // ==================== 10. LALU LINTAS NPC ====================
+        let lastHonk = 0;
+        function updateVehicles(dt) {
+            const hLight = getHorizontalLightColor(), vLight = getVerticalLightColor();
+            const pAlongH = player.x, pAlongV = player.z;
+            const actorR = player.onBike ? 0.6 : 0.45;
+
+            for (const v of vehicles) {
+                let target = v.max;
+                const front = v.pos + v.dir * v.len / 2;
+                const light = v.axis === "h" ? hLight : vLight;
+
+                for (const I of ROADS) {
+                    const d = (I - front) * v.dir;
+                    const stopDist = d - 11.3;
+                    if (light !== "green" && stopDist > -0.6 && stopDist < 60) {
+                        const need = (v.cur * v.cur) / (2 * Math.max(0.1, stopDist));
+                        if (light === "red" || need < 9) target = Math.min(target, Math.sqrt(2 * 7 * Math.max(0, stopDist)));
+                    }
+                    if (d > 5.8 && d < 18) {
+                        const ix = v.axis === "h" ? I : v.road;
+                        const iz = v.axis === "h" ? v.road : I;
+                        for (const o of vehicles) {
+                            if (o.axis === v.axis) continue;
+                            const b = vehicleBox(o);
+                            if (b.maxX > ix - 6.5 && b.minX < ix + 6.5 && b.maxZ > iz - 6.5 && b.minZ < iz + 6.5) {
+                                target = Math.min(target, Math.sqrt(2 * 7 * Math.max(0, stopDist)));
+                                break;
+                            }
+                        }
+                    }
+                }
+                for (const o of vehicles) {
+                    if (o === v || o.axis !== v.axis || o.dir !== v.dir || o.lane !== v.lane) continue;
+                    const rear = o.pos - o.dir * o.len / 2;
+                    const gap = (rear - front) * v.dir;
+                    if (gap > 0 && gap < 25) {
+                        if (gap < 2.5) target = 0;
+                        else target = Math.min(target, o.cur + (gap - 2.5) * 1.1);
+                    }
+                }
+                // Berhenti untuk pemain (pejalan kaki / pesepeda)
+                if (isGameStarted) {
+                    const along = ((v.axis === "h" ? pAlongH : pAlongV) - front) * v.dir;
+                    const lateral = Math.abs((v.axis === "h" ? player.z : player.x) - v.lane);
+                    if (lateral < v.width / 2 + actorR + 0.4 && along > -0.6 && along < 18) {
+                        target = Math.min(target, Math.sqrt(2 * 8 * Math.max(0, along - 1.6)));
+                        if (along < 7 && v.cur > 0.5 && performance.now() - lastHonk > 2500) {
+                            lastHonk = performance.now();
+                            playSfx("honk");
+                        }
+                    }
+                }
+                // Berhenti untuk pejalan kaki NPC yang dekat (keamanan)
+                const dv = target - v.cur;
+                v.cur += Math.max(-14 * dt, Math.min(3.5 * dt, dv));
+                if (v.cur < 0) v.cur = 0;
+                v.pos += v.dir * v.cur * dt;
+                if (v.pos * v.dir > 168) v.pos = -168 * v.dir;
+                if (v.axis === "h") v.mesh.position.set(v.pos, 0.02, v.lane);
+                else v.mesh.position.set(v.lane, 0.02, v.pos);
+            }
+        }
+
+        function updatePeds(dt) {
+            for (const p of peds) {
+                const nearPlayer = Math.hypot(p.x - player.x, p.z - player.z) < 1.3;
+                const sp = nearPlayer ? 0 : p.speed;
+                p.pos += p.dir * sp * dt;
+                if (p.pos > p.a1) { p.pos = p.a1; p.dir = -1; }
+                if (p.pos < p.a0) { p.pos = p.a0; p.dir = 1; }
+                if (p.axis === "h") { p.x = p.pos; p.z = p.perp; p.h.group.rotation.y = p.dir > 0 ? Math.PI / 2 : -Math.PI / 2; }
+                else { p.x = p.perp; p.z = p.pos; p.h.group.rotation.y = p.dir > 0 ? 0 : Math.PI; }
+                p.h.group.position.set(p.x, CURB, p.z);
+                animateHuman(p.h, sp > 0 ? 0.6 : 0, dt, "walk");
+            }
+            missionNPCs.forEach(h => animateHuman(h, 0, dt, "walk"));
+        }
+
+        // ==================== 11. KAMERA ORANG KETIGA ====================
+        const raycaster = new THREE.Raycaster();
+        const camTarget = new THREE.Vector3();
+        const camDir = new THREE.Vector3();
+        function updateCamera(dt) {
+            if (!isGameStarted) {
+                cam.yaw += dt * 0.07;
+            } else if (player.onBike && Math.abs(bike.speed) > 0.8 && performance.now() - cam.lastDrag > 1500) {
+                cam.yaw = lerpAngle(cam.yaw, bike.heading + Math.PI, 1 - Math.exp(-2.8 * dt));
+            }
+            camTarget.set(player.x, player.y + (player.onBike ? 1.9 : 1.6), player.z);
+            camDir.set(Math.sin(cam.yaw) * Math.cos(cam.pitch), Math.sin(cam.pitch), Math.cos(cam.yaw) * Math.cos(cam.pitch));
+            const want = isGameStarted ? cam.dist : 16;
+            let allowed = want;
+            raycaster.set(camTarget, camDir);
+            raycaster.far = want;
+            const hits = raycaster.intersectObjects(camBlockers.concat(missionCamBlockers), false);
+            if (hits.length) allowed = Math.max(1.6, hits[0].distance - 0.4);
+            cam.curDist += (allowed - cam.curDist) * (allowed < cam.curDist ? 1 : 1 - Math.exp(-4 * dt));
+            camera.position.copy(camTarget).addScaledVector(camDir, cam.curDist);
+            if (camera.position.y < 0.4) camera.position.y = 0.4;
+            camera.lookAt(camTarget);
+
+            sun.position.set(player.x + SUN_OFFSET.x, SUN_OFFSET.y, player.z + SUN_OFFSET.z);
+            sun.target.position.set(player.x, 0, player.z);
+        }
+
+        // ==================== 12. PETA MINI ====================
+        const mm = document.getElementById("minimap");
+        const mctx = mm.getContext("2d");
+        const MM = 200, MM_SCALE = 1.1;
+        const mapBuildings = obstacles.filter(b => (b.maxX - b.minX) * (b.maxZ - b.minZ) > 30);
+        function worldToMap(x, z) {
+            const rx = x - player.x, rz = z - player.z;
+            const c = Math.cos(cam.yaw), s = Math.sin(cam.yaw);
+            return { x: MM / 2 + (rx * c - rz * s) * MM_SCALE, y: MM / 2 + (rx * s + rz * c) * MM_SCALE };
+        }
+        function drawMinimap() {
+            mctx.save();
+            mctx.clearRect(0, 0, MM, MM);
+            roundRectPath(mctx, 0, 0, MM, MM, 22);
+            mctx.clip();
+            mctx.fillStyle = "#4d7c3a";
+            mctx.fillRect(0, 0, MM, MM);
+
+            mctx.save();
+            mctx.translate(MM / 2, MM / 2);
+            mctx.rotate(cam.yaw);
+            mctx.scale(MM_SCALE, MM_SCALE);
+            mctx.translate(-player.x, -player.z);
+            mctx.fillStyle = "#2b313c";
+            mctx.fillRect(-WORLD_HALF, -WORLD_HALF, WORLD_HALF * 2, WORLD_HALF * 2);
+            LOTS.forEach((lx, i) => LOTS.forEach((lz, j) => {
+                mctx.fillStyle = "#aab1ba";
+                mctx.fillRect(lx[0] - 3, lz[0] - 3, lx[1] - lx[0] + 6, lz[1] - lz[0] + 6);
+                mctx.fillStyle = isMissionLot(i, j) ? "#6fae55" : "#cfc9bc";
+                mctx.fillRect(lx[0], lz[0], lx[1] - lx[0], lz[1] - lz[0]);
+            }));
+            mctx.fillStyle = "#7c8794";
+            mapBuildings.forEach(b => mctx.fillRect(b.minX, b.minZ, b.maxX - b.minX, b.maxZ - b.minZ));
+            mctx.fillStyle = "#475569";
+            missionObstacles.forEach(b => mctx.fillRect(b.minX, b.minZ, b.maxX - b.minX, b.maxZ - b.minZ));
+            mctx.fillStyle = "#f8fafc";
+            ROADS.forEach(ix => ROADS.forEach(iz => {
+                mctx.fillRect(ix - 10.5, iz - 6, 4, 12); mctx.fillRect(ix + 6.5, iz - 6, 4, 12);
+                mctx.fillRect(ix - 6, iz - 10.5, 12, 4); mctx.fillRect(ix - 6, iz + 6.5, 12, 4);
+            }));
+            mctx.restore();
+
+            mctx.textAlign = "center";
+            mctx.textBaseline = "middle";
+            // Sepeda
+            if (!player.onBike) {
+                const bp = worldToMap(bike.x, bike.z);
+                mctx.font = "15px sans-serif";
+                mctx.fillText("🚲", bp.x, bp.y);
+            }
+            // Lokasi misi
+            missions.forEach(m => {
+                const isDone = missionResults[m.id]?.passed;
+                const isActive = m.order === currentUnlockedOrder;
+                let p = worldToMap(m.door.x, m.door.z);
+                const dx = p.x - MM / 2, dy = p.y - MM / 2, dist = Math.hypot(dx, dy), lim = MM / 2 - 14;
+                if (dist > lim) {
+                    if (!isActive) return;
+                    p = { x: MM / 2 + dx / dist * lim, y: MM / 2 + dy / dist * lim };
+                }
+                mctx.beginPath();
+                mctx.arc(p.x, p.y, isActive ? 11 : 9, 0, Math.PI * 2);
+                mctx.fillStyle = isDone ? "#10b981" : isActive ? "#facc15" : "#64748b";
+                mctx.fill();
+                mctx.lineWidth = 2; mctx.strokeStyle = "#0f172a"; mctx.stroke();
+                mctx.font = isActive ? "13px sans-serif" : "11px sans-serif";
+                mctx.fillText(isDone ? "✓" : m.icon, p.x, p.y + 1);
+            });
+            // Arah utara
+            const n = worldToMap(player.x, player.z - 1000);
+            const ndx = n.x - MM / 2, ndy = n.y - MM / 2, nd = Math.hypot(ndx, ndy);
+            const nx = MM / 2 + ndx / nd * (MM / 2 - 10), ny = MM / 2 + ndy / nd * (MM / 2 - 10);
+            mctx.beginPath(); mctx.arc(nx, ny, 8, 0, Math.PI * 2); mctx.fillStyle = "#0f172a"; mctx.fill();
+            mctx.fillStyle = "#f8fafc"; mctx.font = "bold 10px sans-serif"; mctx.fillText("U", nx, ny + 1);
+            // Pemain
+            const hx = Math.sin(player.heading), hz = Math.cos(player.heading);
+            const c = Math.cos(cam.yaw), s = Math.sin(cam.yaw);
+            const vx = hx * c - hz * s, vy = hx * s + hz * c;
+            mctx.save();
+            mctx.translate(MM / 2, MM / 2);
+            mctx.rotate(Math.atan2(vx, -vy));
+            mctx.beginPath();
+            mctx.moveTo(0, -10); mctx.lineTo(7, 7); mctx.lineTo(0, 3); mctx.lineTo(-7, 7); mctx.closePath();
+            mctx.fillStyle = "#fde047"; mctx.fill();
+            mctx.lineWidth = 2; mctx.strokeStyle = "#0f172a"; mctx.stroke();
+            mctx.restore();
+            mctx.restore();
+        }
+
+        // ==================== 13. LOOP UTAMA ====================
+        function getNearbyActiveMission() {
+            const activeM = missions.find(m => m.order === currentUnlockedOrder);
+            if (!activeM) return null;
+            const dist = Math.hypot(player.x - activeM.door.x, player.z - activeM.door.z);
+            return dist <= 3.2 ? activeM : null;
+        }
+
+        let lastPromptKey = "";
+        let lastDistText = "";
+        function updatePromptAndHud() {
+            const promptEl = document.getElementById("enterZonePrompt");
+            const nearM = (isGameStarted && !isModalOpen) ? getNearbyActiveMission() : null;
+            const nearBike = isGameStarted && !isModalOpen && !player.onBike && Math.hypot(player.x - bike.x, player.z - bike.z) < 2.6;
+            let key = "", text = "";
+            if (nearM) {
+                key = "m" + nearM.id + player.onBike;
+                text = player.onBike ? `Turun dari sepeda (F) untuk masuk ${nearM.locationName}` : `Masuk ${nearM.locationName} (E / Spasi / Klik)`;
+            } else if (nearBike) {
+                key = "bike"; text = "Naik sepeda (F) ⛑️";
+            }
+            if (key !== lastPromptKey) {
+                lastPromptKey = key;
+                if (key) {
+                    document.getElementById("enterZoneText").textContent = text;
+                    promptEl.classList.remove("hidden");
+                } else promptEl.classList.add("hidden");
+            }
+            const activeM = missions.find(m => m.order === currentUnlockedOrder);
+            const dt = activeM ? `${Math.round(Math.hypot(player.x - activeM.door.x, player.z - activeM.door.z))} m` : "🏁";
+            if (dt !== lastDistText) { lastDistText = dt; document.getElementById("objDistance").textContent = dt; }
+
+            const bi = document.getElementById("bikeInfo");
+            if (player.onBike) {
+                bi.classList.remove("hidden");
+                bi.textContent = `🚲 ${Math.round(Math.abs(bike.speed) * 3.6)} km/j • ⛑️ Helm SNI terpasang`;
+            } else if (!bi.classList.contains("hidden")) bi.classList.add("hidden");
+        }
+
+        let lastT = performance.now();
+        let policeBlink = 0;
+        function gameLoop(t) {
+            const dt = Math.min(0.05, Math.max(0, (t - lastT) / 1000));
+            lastT = t;
+
+            trafficSignal.timer += dt;
+            if (trafficSignal.timer >= trafficSignal.durations[trafficSignal.phase]) {
+                trafficSignal.timer = 0;
+                if (trafficSignal.phase === "h_green") trafficSignal.phase = "h_yellow";
+                else if (trafficSignal.phase === "h_yellow") trafficSignal.phase = "v_green";
+                else if (trafficSignal.phase === "v_green") trafficSignal.phase = "v_yellow";
+                else trafficSignal.phase = "h_green";
+                applySignalVisuals();
+            }
+
+            updateVehicles(dt);
+            updatePeds(dt);
+            updatePlayer(dt);
+            if (isGameStarted && !isModalOpen) checkTrafficNormCompliance();
+            updatePromptAndHud();
+            updateCamera(dt);
+
+            policeBlink += dt;
+            const on = Math.floor(policeBlink * 2.5) % 2 === 0;
+            policeLightMats.a.color.setHex(on ? 0xff2d2d : 0x4a0d0d);
+            policeLightMats.b.color.setHex(on ? 0x14234a : 0x2d6bff);
+            missionVisuals.forEach(v => {
+                if (!v) return;
+                v.arrow.position.y = CURB + 3.2 + Math.sin(t / 300) * 0.35;
+                v.arrow.rotation.y += dt * 2;
+                v.ring.rotation.z += dt * 0.8;
+            });
+
+            drawMinimap();
+            renderer.render(scene, camera);
+            requestAnimationFrame(gameLoop);
+        }
+
+        window.addEventListener("resize", () => {
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+        });
+
+        // ==================== 14. PANEL MISI & MODAL MISI ====================
+        function toggleMissionPanel() {
+            document.getElementById("missionPanel").classList.toggle("hidden");
+        }
+
+        function renderMissionSidebar() {
+            const container = document.getElementById("missionSidebarList");
+            container.innerHTML = "";
+            missions.forEach(m => {
+                const isDone = missionResults[m.id]?.passed;
+                const isActive = m.order === currentUnlockedOrder;
+                const isLocked = m.order > currentUnlockedOrder;
+                const card = document.createElement("div");
+                card.className = `p-3 rounded-2xl border transition-all ${
+                    isDone ? "bg-emerald-950/50 border-emerald-500/40"
+                    : isActive ? "bg-indigo-950/80 border-amber-400 active-stage-badge cursor-pointer"
+                    : "bg-slate-800/40 border-slate-800 opacity-60"}`;
+                if (isActive) {
+                    card.onclick = () => {
+                        cam.yaw = Math.atan2(player.x - m.door.x, player.z - m.door.z);
+                        cam.pitch = 0.3;
+                        cam.lastDrag = performance.now();
+                        showToast(m.icon, `Menuju ${m.locationName}`, "Kamera diarahkan ke lokasi misi. Ikuti cahaya kuning dan penanda di peta mini. Jangan lupa menyeberang lewat zebra cross!");
+                    };
+                }
+                card.innerHTML = `
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-2xl">${m.icon}</span>
+                            <div>
+                                <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded border ${m.badgeBg || ""}">Tahap ${m.order} • ${m.normType}</span>
+                                <h4 class="font-bold text-sm text-white mt-1">${m.locationName}</h4>
+                            </div>
+                        </div>
+                        <span class="text-xs font-bold ${isDone ? "text-emerald-400" : isActive ? "text-amber-300" : "text-slate-500"}">
+                            ${isDone ? "✅ Selesai" : isActive ? "🎯 Aktif" : isLocked ? "🔒 Terkunci" : ""}
+                        </span>
+                    </div>`;
+                container.appendChild(card);
+            });
+
+            const activeM = missions.find(m => m.order === currentUnlockedOrder);
+            if (activeM) {
+                document.getElementById("objIcon").textContent = activeM.icon;
+                document.getElementById("objTitle").textContent = `Tahap ${activeM.order}: Menuju ${activeM.locationName} (${activeM.normType})`;
+            } else {
+                document.getElementById("objIcon").textContent = "🏆";
+                document.getElementById("objTitle").textContent = "Semua Misi Selesai! Buka Rapor & Unduh Sertifikatmu!";
+            }
+            updateMissionVisuals();
+        }
+
+        function triggerActiveMissionModal() {
+            const activeM = missions.find(m => m.order === currentUnlockedOrder);
+            if (!activeM || !getNearbyActiveMission() || player.onBike) return;
+            activeMissionObj = activeM;
+            currentQuestionIdx = 0;
+            currentMissionMistakes = 0;
+            setModalOpen(true);
+            playSfx("click");
+            renderMissionQuestion();
+            document.getElementById("missionModal").classList.remove("hidden");
+        }
+
+        function renderMissionQuestion() {
+            const m = activeMissionObj;
+            const q = m.activeQuestions[currentQuestionIdx];
+            questionAnswered = false;
+
+            document.getElementById("missionSceneHeader").className = `p-5 sm:p-6 bg-gradient-to-r ${m.colorTheme} text-white relative`;
+            document.getElementById("modalNormBadge").textContent = `Tahap ${m.order} • ${m.normType}`;
+            document.getElementById("modalQuestionCounter").textContent = `Tantangan ${currentQuestionIdx + 1} dari ${m.activeQuestions.length}`;
+            document.getElementById("modalSceneIcon").textContent = m.icon;
+            document.getElementById("modalLocationTitle").textContent = m.locationName;
+            document.getElementById("modalSceneAtmosphere").textContent = m.atmosphere;
+            document.getElementById("modalScenarioText").textContent = q.scenario;
+
+            const optionsBox = document.getElementById("modalOptionsContainer");
+            optionsBox.innerHTML = "";
+            const letters = ["A", "B", "C", "D", "E"];
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "w-full text-left p-3.5 sm:p-4 rounded-2xl bg-slate-800 border-2 border-slate-700 hover:border-amber-400/70 transition-all flex items-start gap-3 cursor-pointer";
+                btn.innerHTML = `
+                    <span class="w-7 h-7 rounded-lg bg-slate-700 text-amber-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${letters[idx]}</span>
+                    <span class="text-xs sm:text-sm text-slate-100 font-medium leading-relaxed"></span>`;
+                btn.lastElementChild.textContent = opt.text;
+                btn.onclick = () => handleOptionSelect(opt, btn);
+                optionsBox.appendChild(btn);
+            });
+            document.getElementById("modalFeedbackBox").classList.add("hidden");
+            document.getElementById("btnNextQuestion").classList.add("hidden");
+        }
+
+        function handleOptionSelect(option, btnEl) {
+            if (questionAnswered) return;
+            questionAnswered = true;
+            const feedbackBox = document.getElementById("modalFeedbackBox");
+            const feedbackTitle = document.getElementById("feedbackTitle");
+            const feedbackBody = document.getElementById("feedbackBody");
+            const nextBtn = document.getElementById("btnNextQuestion");
+
+            btnEl.classList.remove("border-slate-700");
+            if (option.isCorrect) {
+                btnEl.classList.add("border-emerald-400", "bg-emerald-950/60");
+                feedbackBox.className = "p-4 rounded-2xl border border-emerald-500/50 bg-emerald-950/70 text-emerald-100";
+                feedbackTitle.textContent = "✅ Perilaku Tepat & Sesuai Norma!";
+                playSfx("correct");
+            } else {
+                btnEl.classList.add("border-rose-500", "bg-rose-950/60");
+                feedbackBox.className = "p-4 rounded-2xl border border-rose-500/50 bg-rose-950/70 text-rose-100";
+                feedbackTitle.textContent = "⚠️ Sanksi Pelanggaran Norma!";
+                currentMissionMistakes++;
+                playerScore = Math.max(0, playerScore - 10);
+                updateHUD();
+                playSfx("wrong");
+            }
+            feedbackBody.textContent = option.feedback;
+            feedbackBox.classList.remove("hidden");
+            const isLastQuestion = currentQuestionIdx >= activeMissionObj.activeQuestions.length - 1;
+            nextBtn.textContent = isLastQuestion ? "Selesaikan Misi Ini 🎉" : "Lanjut Tantangan Berikutnya ➡️";
+            nextBtn.classList.remove("hidden");
+        }
+
+        function handleNextQuestionStep() {
+            if (currentQuestionIdx < activeMissionObj.activeQuestions.length - 1) {
+                currentQuestionIdx++;
+                renderMissionQuestion();
+            } else {
+                missionResults[activeMissionObj.id] = { passed: true, mistakes: currentMissionMistakes };
+                currentUnlockedOrder++;
+                closeMissionModal();
+                // Lanjut ke urutan misi berikutnya yang tersedia (mendukung nomor urut tidak berurutan)
+                const remaining = missions.filter(m => !missionResults[m.id]?.passed).sort((a, b) => a.order - b.order);
+                if (remaining.length) currentUnlockedOrder = remaining[0].order;
+                updateHUD();
+                renderMissionSidebar();
+                if (!remaining.length) {
+                    currentUnlockedOrder = Infinity;
+                    renderMissionSidebar();
+                    setTimeout(() => openSummaryModal(), 350);
+                } else {
+                    const nextM = remaining[0];
+                    showToast("🎉", `Misi ${activeMissionObj.normType} Tuntas!`, `Lanjutkan perjalananmu menuju ${nextM.locationName} (${nextM.normType}). Ikuti cahaya kuning!`);
+                }
+            }
+        }
+
+        function closeMissionModal() {
+            document.getElementById("missionModal").classList.add("hidden");
+            setModalOpen(false);
+        }
+
+        // ==================== 15. HUD & REKAP ====================
+        function updateHUD() {
+            document.getElementById("hudScore").textContent = playerScore;
+            const completedCount = Object.values(missionResults).filter(r => r.passed).length;
+            document.getElementById("hudProgress").textContent = `${completedCount} / ${missions.length}`;
+        }
+
+        let toastTimeout = null;
+        function showToast(icon, title, message) {
+            const box = document.getElementById("toastBox");
+            const bad = icon === "🚨" || icon === "⚠️";
+            box.className = `absolute top-[120px] md:top-[76px] left-1/2 -translate-x-1/2 w-[92vw] sm:w-[420px] p-3.5 rounded-2xl shadow-xl backdrop-blur-md pointer-events-auto border ${bad ? "bg-rose-950/95 border-rose-500" : "bg-indigo-950/95 border-indigo-400"}`;
+            document.getElementById("toastIcon").textContent = icon;
+            const t = document.getElementById("toastTitle");
+            t.textContent = title;
+            t.className = `text-xs sm:text-sm font-bold ${bad ? "text-rose-200" : "text-amber-200"}`;
+            const msg = document.getElementById("toastMessage");
+            msg.textContent = message;
+            msg.className = `text-xs mt-0.5 leading-relaxed ${bad ? "text-rose-100/90" : "text-indigo-100/90"}`;
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => box.classList.add("hidden"), 5000);
+        }
+
+        function copyReportText() {
+            const text = `RAPOR KOTA NORMA 3D - SD MUHAMMADIYAH GKB GRESIK\nNama: ${playerProfile.name}\nKelas: ${playerProfile.className}\nSkor Etika: ${playerScore}/100\nMisi Tuntas: ${Object.values(missionResults).filter(r => r.passed).length}/${missions.length}\nPelanggaran Lalu Lintas: ${trafficViolations}`;
+            const temp = document.createElement("textarea");
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand("copy");
+            document.body.removeChild(temp);
+            showToast("📋", "Rekap Berhasil Disalin", "Hasil belajar siswa telah disalin ke papan klip (clipboard).");
+        }
+
+        // ==================== 16. PANEL GURU (EDIT JSON) & RESET ====================
+        function openTeacherModal() {
+            setModalOpen(true);
+            document.getElementById("jsonEditorArea").value = JSON.stringify(currentSourceData, null, 2);
+            document.getElementById("teacherModal").classList.remove("hidden");
+        }
+
+        function closeTeacherModal() {
+            document.getElementById("teacherModal").classList.add("hidden");
+            setModalOpen(false);
+        }
+
+        function applyCustomJSON() {
+            try {
+                const parsed = JSON.parse(document.getElementById("jsonEditorArea").value);
+                if (!Array.isArray(parsed) || parsed.length === 0) throw new Error("Format array tidak valid");
+                parsed.forEach(m => {
+                    if (!m.id || !Array.isArray(m.questionPool) || !m.questionPool.length) throw new Error("Data misi tidak lengkap");
+                });
+                currentSourceData = parsed;
+                prepareMissions();
+                buildMissionStructures();
+                closeTeacherModal();
+                resetGameStateOnly();
+                const extra = parsed.length > MISSION_SLOTS.length ? ` Catatan: kota hanya memuat ${MISSION_SLOTS.length} lokasi, jadi hanya ${MISSION_SLOTS.length} misi pertama yang dipakai.` : "";
+                showToast("✅", "Bank Soal Diperbarui", "Soal baru berhasil diterapkan dan diacak otomatis." + extra);
+            } catch (err) {
+                showToast("⚠️", "Format JSON Tidak Valid", "Periksa kembali tanda koma, tanda kutip, serta pastikan setiap misi memiliki id dan questionPool.");
+            }
+        }
+
+        function resetGameStateOnly() {
+            prepareMissions();
+            missionResults = {};
+            const sorted = [...missions].sort((a, b) => a.order - b.order);
+            currentUnlockedOrder = sorted.length ? sorted[0].order : 1;
+            playerScore = 100;
+            trafficViolations = 0;
+            lastViolationTime = 0;
+            praisedCrossing = false;
+            crossState = null;
+            player.x = START_POS.x; player.z = START_POS.z; player.y = CURB; player.vy = 0;
+            player.heading = Math.PI; player.grounded = true;
+            player.onBike = false;
+            if (player.model) player.model.helmet.visible = false;
+            bike.x = BIKE_START.x; bike.z = BIKE_START.z; bike.heading = Math.PI; bike.speed = 0;
+            cam.yaw = 0; cam.pitch = 0.38;
+            updateHUD();
+            renderMissionSidebar();
+        }
+
+        // ==================== 17. INISIALISASI ====================
+        window.onload = function () {
+            prepareMissions();
+            buildMissionStructures();
+            rebuildPlayerModel();
+            const sorted = [...missions].sort((a, b) => a.order - b.order);
+            currentUnlockedOrder = sorted.length ? sorted[0].order : 1;
+            renderMissionSidebar();
+            updateHUD();
+            applySignalVisuals();
+            requestAnimationFrame((t) => { lastT = t; gameLoop(t); });
+        };
+    </script>
+</body>
+</html>
